@@ -7,7 +7,7 @@
   const DATA_URL = "./data/tata-tertib.json";
   const CACHE_STORAGE_KEY = "tatib_dafi_dataset_v1";
   const MAX_INITIAL_RESULTS = 5;
-  const SCORE_CUTOFF = 0.56;
+  const SCORE_CUTOFF = 0.42;
 
   const FUSE_OPTIONS = {
     includeScore: true,
@@ -35,7 +35,8 @@
     "poin", "poinnya", "siswa", "siswi", "santri", "murid", "anak", "sekolah", "guru",
     "tolong", "cari", "carikan", "lihat", "info", "dong", "ya", "sih", "nih", "kok",
     "bolehkah", "bagaimanakah", "bawa", "membawa", "pakai", "memakai", "datang",
-    "masuk", "kenapa", "mengapa", "lebih", "kurang", "kali"
+    "masuk", "kenapa", "mengapa", "lebih", "kurang", "kali",
+    "ketentuan", "baik", "benar", "tepat", "jelaskan", "sebutkan"
   ]);
 
   const VALID_TIPE = new Set(["pelanggaran", "kewajiban", "hak", "prosedur"]);
@@ -135,19 +136,16 @@
     return null;
   }
 
-  function hasExactWord(rule, token) {
-    if (rule.id.toLowerCase() === token) return true;
+  function exactMatchScore(rule, token) {
+    if (rule.id.toLowerCase() === token) return 0;
     const re = getWordRegex(token);
     if (Array.isArray(rule.kata_kunci) && rule.kata_kunci.some((k) => re.test(String(k)))) {
-      return true;
+      return 0.01;
     }
-    return (
-      re.test(rule.judul) ||
-      re.test(rule.isi) ||
-      re.test(rule.kategori) ||
-      re.test(rule.pasal) ||
-      re.test(rule.sanksi || "")
-    );
+    if (re.test(rule.judul)) return 0.04;
+    if (re.test(rule.isi) || re.test(rule.sanksi || "")) return 0.14;
+    if (re.test(rule.kategori) || re.test(rule.pasal)) return 0.18;
+    return -1;
   }
 
   function matchToken(fuse, rules, token) {
@@ -160,15 +158,11 @@
     // require whole-word matching to avoid false fuzzy matches inside long words
     if (token.length <= 3) {
       const hits = [];
-      const re = getWordRegex(token);
       for (const r of rules) {
-        if (!hasExactWord(r, token)) continue;
-        const inKeywords = r.kata_kunci.some((k) => re.test(String(k)));
-        const inTitle = re.test(r.judul);
-        hits.push({
-          item: r,
-          score: inKeywords ? 0.01 : inTitle ? 0.05 : 0.12
-        });
+        const score = exactMatchScore(r, token);
+        if (score >= 0) {
+          hits.push({ item: r, score });
+        }
       }
       return hits;
     }
@@ -180,15 +174,13 @@
       }
     }
 
-    // Ensure exact word matches in isi/sanksi are never suppressed by weighted dilution
+    // Ensure exact word matches in title/keywords/isi/sanksi are accurately prioritized
     for (const r of rules) {
-      if (!hasExactWord(r, token)) continue;
+      const exactScore = exactMatchScore(r, token);
+      if (exactScore < 0) continue;
       const prev = hits.get(r.id);
-      if (!prev || prev.score > 0.15) {
-        hits.set(r.id, {
-          item: r,
-          score: Math.min(prev ? prev.score : 0.16, 0.16)
-        });
+      if (!prev || prev.score > exactScore) {
+        hits.set(r.id, { item: r, score: exactScore });
       }
     }
 
@@ -264,30 +256,55 @@
       return a.bestScore - b.bestScore;
     });
 
-    // Adaptive cutoff: when top hit is exact/near-exact, trim weak fuzzy tail noise
-    if (sorted.length > 0 && sorted[0].bestScore <= 0.06) {
+    // Adaptive cutoff: prioritize full-token matches and trim partial/weak noise
+    if (sorted.length > 0) {
       const topTokens = sorted[0].matchedTokens;
-      return sorted
-        .filter((e) => e.matchedTokens === topTokens && e.bestScore <= 0.25)
-        .map((e) => e.item);
+      if (tokens.length >= 2 && topTokens === tokens.length && sorted[0].bestScore <= 0.22) {
+        return sorted
+          .filter((e) => e.matchedTokens === topTokens && e.bestScore <= 0.28)
+          .map((e) => e.item);
+      }
+      if (sorted[0].bestScore <= 0.08) {
+        return sorted
+          .filter((e) => e.matchedTokens === topTokens && e.bestScore <= 0.16)
+          .map((e) => e.item);
+      }
     }
 
     return sorted.map((entry) => entry.item);
   }
 
+  function formatDisplayDocName(dokumen) {
+    return String(dokumen || "")
+      .replace(/DAFI\s+Pesantren\s+Al-?Qur['’`]?an\s+Science/gi, "DAFI")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function formatDisplayPage(halaman) {
+    return String(halaman || "")
+      .replace(/\s*\(PDF\s+hal\.[^)]*\)/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
   function resolveSourceInfo(rule, metadata) {
     const sumber = rule && rule.sumber && typeof rule.sumber === "object" ? rule.sumber : {};
-    const dokumen =
+    const rawDokumen =
       (typeof sumber.dokumen === "string" && sumber.dokumen.trim()) ||
       (metadata && typeof metadata.sumber_dokumen === "string" && metadata.sumber_dokumen.trim()) ||
       (metadata && metadata.judul_dokumen
         ? `${metadata.judul_dokumen}${metadata.nama_sekolah ? ` — ${metadata.nama_sekolah}` : ""}`
         : "");
-    const halaman =
+    const rawHalaman =
       typeof sumber.halaman === "string" && sumber.halaman.trim()
         ? sumber.halaman.trim()
         : "";
-    return { dokumen, halaman };
+    return {
+      dokumen: formatDisplayDocName(rawDokumen),
+      halaman: formatDisplayPage(rawHalaman),
+      rawHalaman
+    };
   }
 
   function detectQueryIntent(rawQuery) {
@@ -334,6 +351,14 @@
       .trim();
   }
 
+  function formatDisplayPasal(pasal) {
+    return String(pasal || "")
+      .replace(/\bKategori Pelanggaran\b/gi, "Pelanggaran")
+      .replace(/\bTata Tertib\s+/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
   function summarizeCrisp(text, maxLen) {
     const clean = String(text || "").replace(/\s+/g, " ").trim();
     if (!clean || clean.length <= maxLen) return clean;
@@ -352,8 +377,9 @@
       : [];
     const sekolah = (metadata && metadata.nama_sekolah) || "DAFI Pesantren Al-Qur'an Science";
     const versi = (metadata && metadata.versi) || "TA 2025/2026";
-    const sumberDok =
-      (metadata && metadata.sumber_dokumen) || `Tata Tertib Santri ${sekolah} (${versi})`;
+    const sumberDok = formatDisplayDocName(
+      (metadata && metadata.sumber_dokumen) || `Tata Tertib Santri ${sekolah} (${versi})`
+    );
 
     return {
       leadText: `Panduan & Garis Besar Tata Tertib (${rulesCount || 0} Pasal Resmi)`,
@@ -382,6 +408,37 @@
     };
   }
 
+  function formatShortPasal(pasal) {
+    const str = String(pasal || "").trim();
+    if (!str) return "Tata Tertib Santri";
+    const firstPart = str.split("&")[0].trim();
+    const parts = firstPart.split("•").map((p) => p.trim()).filter(Boolean);
+    return parts.length > 1 ? parts[1] : parts[0];
+  }
+
+  function appendInlineFormattedText(parentEl, text) {
+    const str = String(text || "");
+    const parts = str.split(/(\*[^*]+\*)/g);
+    const frag = document.createDocumentFragment();
+    for (const part of parts) {
+      if (!part) continue;
+      if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+        const strong = document.createElement("strong");
+        strong.className = "inline-pasal-ref";
+        strong.textContent = part.slice(1, -1);
+        frag.appendChild(strong);
+      } else {
+        frag.appendChild(document.createTextNode(part));
+      }
+    }
+    parentEl.appendChild(frag);
+  }
+
+  function extractPdfPageNumber(halaman) {
+    const m = String(halaman || "").match(/PDF\s+hal\.\s*(\d+)/i);
+    return m ? Number(m[1]) : null;
+  }
+
   function buildConversationalReply(rawQuery, results, metadata, options) {
     if (!Array.isArray(results) || results.length === 0) return null;
 
@@ -395,7 +452,7 @@
       const suffix = results.length > 3 ? `, dan ${results.length - 3} ketentuan lainnya` : "";
       return {
         leadText: `Pencarian Cepat "${opts.categoryName}" (${results.length} pasal):`,
-        answerText: `Membahas ${previewTitles.join("; ")}${suffix}. Rincian isi pasal dan halamannya tersedia pada kartu di bawah.`,
+        answerText: `Membahas ${previewTitles.join("; ")}${suffix}. Rincian bunyi pasal resmi tersedia di bawah.`,
         noteText: "",
         sourceText: dokumen
           ? `Sumber: ${dokumen} (pasal & halaman tercantum di tiap kartu).`
@@ -405,46 +462,57 @@
 
     const intent = detectQueryIntent(rawQuery);
     const topic = cleanRuleTopic(top.judul);
+    const shortPasal = formatShortPasal(top.pasal);
+    const hasCustomSummary = typeof top.ringkasan === "string" && top.ringkasan.trim().length > 0;
     const hasSanksi = typeof top.sanksi === "string" && top.sanksi.trim().length > 0;
     const hasTingkat = typeof top.tingkat === "string" && top.tingkat.trim().length > 0;
 
-    let leadText;
-    if (intent === "sanksi") {
-      leadText = hasSanksi
-        ? `Konsekuensi terkait ${topic}:`
-        : `Ketentuan resmi terkait ${topic}:`;
-    } else if (intent === "izin") {
-      if (top.tipe === "hak") {
-        leadText = `Hak santri terkait ${topic}:`;
-      } else if (top.tipe === "pelanggaran") {
-        leadText = `Ketentuan larangan/pelanggaran — ${topic}:`;
-      } else {
-        leadText = `Aturan izin mengenai ${topic}:`;
-      }
-    } else if (intent === "waktu") {
-      leadText = `Waktu/jadwal terkait ${topic}:`;
-    } else if (intent === "prosedur") {
-      leadText = `Prosedur resmi ${topic}:`;
-    } else if (intent === "definisi") {
-      leadText = `Pengertian & ketentuan ${topic}:`;
-    } else {
-      leadText = `${topic} (${top.pasal}):`;
-    }
+    let leadText = "";
+    let answerText = "";
 
-    const parts = [];
-    const crispBody = summarizeCrisp(top.isi, 210);
-    if (intent === "sanksi" && hasSanksi) {
-      const tingkatLabel = hasTingkat ? `Tingkat ${top.tingkat.trim()} — ` : "";
-      parts.push(`${tingkatLabel}${top.sanksi.trim()}`);
-      parts.push(`Dasar aturan: ${crispBody}`);
-    } else {
-      parts.push(crispBody);
-      if (hasSanksi) {
-        const tingkatInfo = hasTingkat ? ` (${top.tingkat.trim()})` : "";
-        parts.push(`Konsekuensi${tingkatInfo}: ${summarizeCrisp(top.sanksi, 160)}`);
-      } else if (hasTingkat) {
-        parts.push(`Kategori tingkat: ${top.tingkat.trim()}.`);
+    if (hasCustomSummary) {
+      answerText = top.ringkasan.trim();
+      if (intent === "sanksi" && hasSanksi) {
+        const tingkatLabel = hasTingkat ? `Tingkat ${top.tingkat.trim()}: ` : "Konsekuensi: ";
+        leadText = `Konsekuensi terkait ${topic}:`;
+        answerText = `${tingkatLabel}${top.sanksi.trim()} ${answerText}`;
       }
+    } else {
+      if (intent === "sanksi") {
+        leadText = hasSanksi
+          ? `Konsekuensi terkait ${topic}:`
+          : `Ketentuan resmi terkait ${topic}:`;
+      } else if (intent === "izin") {
+        leadText =
+          top.tipe === "hak"
+            ? `Hak santri terkait ${topic}:`
+            : top.tipe === "pelanggaran"
+              ? `Ketentuan larangan — ${topic}:`
+              : `Aturan izin mengenai ${topic}:`;
+      } else if (intent === "waktu") {
+        leadText = `Waktu/jadwal terkait ${topic}:`;
+      } else if (intent === "prosedur") {
+        leadText = `Prosedur resmi ${topic}:`;
+      } else if (intent === "definisi") {
+        leadText = `Pengertian & ketentuan ${topic}:`;
+      }
+
+      const parts = [];
+      const crispBody = summarizeCrisp(top.isi, 220);
+      if (intent === "sanksi" && hasSanksi) {
+        const tingkatLabel = hasTingkat ? `Tingkat ${top.tingkat.trim()} — ` : "";
+        parts.push(`${tingkatLabel}${top.sanksi.trim()}`);
+        parts.push(`Menurut ketentuan pada *${shortPasal}*, ${crispBody.charAt(0).toLowerCase()}${crispBody.slice(1)}`);
+      } else {
+        parts.push(`Menurut ketentuan pada *${shortPasal}*, ${crispBody.charAt(0).toLowerCase()}${crispBody.slice(1)}`);
+        if (hasSanksi) {
+          const tingkatInfo = hasTingkat ? ` (${top.tingkat.trim()})` : "";
+          parts.push(`Konsekuensi${tingkatInfo}: ${summarizeCrisp(top.sanksi, 160)}`);
+        } else if (hasTingkat) {
+          parts.push(`Kategori tingkat: ${top.tingkat.trim()}.`);
+        }
+      }
+      answerText = parts.join(" ");
     }
 
     let noteText = "";
@@ -454,23 +522,57 @@
         .map((r) => cleanRuleTopic(r.judul))
         .join("; ");
       const moreCount = results.length > 3 ? ` (+${results.length - 3} lainnya)` : "";
-      noteText = `Terkait lainnya: ${relatedTitles}${moreCount}. Lihat rinciannya pada kartu di bawah.`;
+      noteText = `Terkait lainnya: ${relatedTitles}${moreCount}.`;
     }
 
     return {
       leadText,
-      answerText: parts.join(" "),
+      answerText,
       noteText,
       sourceText: sourceBase
-        ? `Sumber utama: ${sourceBase} (${top.pasal} • ${top.id}).`
-        : `Rujukan: ${top.pasal} (${top.id}).`
+        ? `Sumber: ${sourceBase}`
+        : `Rujukan: ${top.pasal}`
+    };
+  }
+
+  function shouldAskClarification(cleanedQuery, tokens, results, intent) {
+    if (!Array.isArray(results) || results.length < 2) return false;
+    if (intent !== "umum") return false;
+    if (!Array.isArray(tokens) || tokens.length === 0 || tokens.length > 2) return false;
+    if (/^dafi-[a-z]+-\d+$/i.test(String(cleanedQuery || "").trim())) return false;
+    return true;
+  }
+
+  function buildClarificationReply(rawQuery, results, metadata) {
+    const topic = String(rawQuery || "").trim();
+    const options = results.slice(0, 4).map((r) => {
+      const baseLabel = cleanRuleTopic(r.judul);
+      const label =
+        r.tipe === "pelanggaran" && !/^(?:larangan|sanksi|konsekuensi|pelanggaran)/i.test(baseLabel)
+          ? `Konsekuensi: ${baseLabel}`
+          : baseLabel;
+      return { label, ruleId: r.id };
+    });
+
+    const sekolah = (metadata && metadata.nama_sekolah) || "DAFI";
+    const sumberDok = formatDisplayDocName(
+      (metadata && metadata.sumber_dokumen) || `Tata Tertib Santri ${sekolah}`
+    );
+
+    return {
+      leadText: `Terkait *${topic}*, apa yang ingin kamu ketahui?`,
+      promptText: "Pilih salah satu topik di bawah ini, atau buka seluruh pasal terkait langsung:",
+      options,
+      sourceText: `Ditemukan ${results.length} pasal terkait pada ${sumberDok}.`
     };
   }
 
   function formatWhatsAppText(rule, metadata) {
     const lines = [];
-    lines.push(`*${rule.pasal} — ${rule.judul}*`);
-    lines.push(`_Kategori: ${rule.kategori}_`);
+    const displayPasal = formatDisplayPasal(rule.pasal);
+    const displayJudul = cleanRuleTopic(rule.judul);
+    lines.push(`*${displayPasal} — ${displayJudul}*`);
+    lines.push(`_Topik: ${rule.kategori}_`);
     lines.push("");
     lines.push(rule.isi);
 
@@ -484,10 +586,10 @@
         lines.push(`*Tingkat:* ${rule.tingkat.trim()}`);
       }
       if (hasSanksi) {
-        lines.push(`*Konsekuensi Logis / Sanksi:* ${rule.sanksi.trim()}`);
+        lines.push(`*Konsekuensi / Sanksi:* ${rule.sanksi.trim()}`);
       }
       if (hasPoin) {
-        lines.push(`*Poin Pelanggaran:* ${rule.poin} poin`);
+        lines.push(`*Poin:* ${rule.poin} poin`);
       }
     }
 
@@ -565,6 +667,8 @@
       searchRules,
       resolveSourceInfo,
       detectQueryIntent,
+      shouldAskClarification,
+      buildClarificationReply,
       buildGuideReply,
       buildConversationalReply,
       formatWhatsAppText,
@@ -627,9 +731,19 @@
   }
 
   function scrollElementIntoView(el, block) {
-    if (!el) return;
+    if (!el || !dom.chatStream) return;
     requestAnimationFrame(() => {
-      el.scrollIntoView({ behavior: "smooth", block: block || "start" });
+      const streamRect = dom.chatStream.getBoundingClientRect();
+      const elRect = el.getBoundingClientRect();
+      const targetTop =
+        block === "end"
+          ? dom.chatStream.scrollHeight
+          : Math.max(0, dom.chatStream.scrollTop + (elRect.top - streamRect.top) - 10);
+      if (typeof dom.chatStream.scrollTo === "function") {
+        dom.chatStream.scrollTo({ top: targetTop, behavior: "smooth" });
+      } else {
+        dom.chatStream.scrollTop = targetTop;
+      }
     });
   }
 
@@ -951,9 +1065,10 @@
     const metaWrap = document.createElement("div");
     metaWrap.className = "card-meta";
 
+    const displayPasal = formatDisplayPasal(rule.pasal);
     const pasalSpan = document.createElement("span");
     pasalSpan.className = "pasal-label";
-    pasalSpan.textContent = rule.pasal;
+    pasalSpan.textContent = displayPasal;
 
     const sepSpan = document.createElement("span");
     sepSpan.className = "meta-sep";
@@ -963,7 +1078,7 @@
     const kategoriBtn = document.createElement("button");
     kategoriBtn.type = "button";
     kategoriBtn.className = "kategori-link";
-    kategoriBtn.title = `Lihat semua pasal kategori ${rule.kategori}`;
+    kategoriBtn.title = `Lihat semua pasal topik ${rule.kategori}`;
     kategoriBtn.textContent = rule.kategori;
     kategoriBtn.addEventListener("click", () => {
       submitQuery(`Lihat semua: ${rule.kategori}`);
@@ -976,15 +1091,19 @@
     const badgesRight = document.createElement("div");
     badgesRight.className = "badges-right";
 
-    if (tipeValue) {
+    const tingkatRaw =
+      typeof rule.tingkat === "string" && rule.tingkat.trim() ? rule.tingkat.trim() : "";
+    const skipRedundantPelanggaranBadge =
+      tipeValue === "pelanggaran" && Boolean(tingkatRaw);
+
+    if (tipeValue && !skipRedundantPelanggaranBadge) {
       const tipeBadge = document.createElement("span");
       tipeBadge.className = `badge badge-tipe badge-tipe-${tipeValue}`;
       tipeBadge.textContent = tipeValue;
       badgesRight.appendChild(tipeBadge);
     }
 
-    if (typeof rule.tingkat === "string" && rule.tingkat.trim()) {
-      const tingkatRaw = rule.tingkat.trim();
+    if (tingkatRaw) {
       const lowerTingkat = tingkatRaw.toLowerCase();
       let tingkatClass = "badge-tingkat-ringan";
       if (lowerTingkat.includes("berat")) {
@@ -994,7 +1113,10 @@
       }
       const tingkatBadge = document.createElement("span");
       tingkatBadge.className = `badge ${tingkatClass}`;
-      tingkatBadge.textContent = tingkatRaw;
+      tingkatBadge.textContent =
+        tipeValue === "pelanggaran" && !/pelanggaran/i.test(displayPasal)
+          ? `Pelanggaran • ${tingkatRaw}`
+          : tingkatRaw;
       badgesRight.appendChild(tingkatBadge);
     }
 
@@ -1009,9 +1131,10 @@
     topRow.appendChild(badgesRight);
 
     // Title & Body (with XSS-safe match highlighting)
+    const displayJudul = cleanRuleTopic(rule.judul);
     const titleEl = document.createElement("h2");
     titleEl.className = "rule-title";
-    appendHighlightedText(titleEl, rule.judul, highlightTokens);
+    appendHighlightedText(titleEl, displayJudul, highlightTokens);
 
     const bodyEl = document.createElement("p");
     bodyEl.className = "rule-body";
@@ -1028,7 +1151,7 @@
 
       const sanksiLabel = document.createElement("span");
       sanksiLabel.className = "sanksi-label";
-      sanksiLabel.textContent = "Konsekuensi Logis / Sanksi";
+      sanksiLabel.textContent = "Konsekuensi / Sanksi";
 
       const sanksiText = document.createElement("span");
       appendHighlightedText(sanksiText, rule.sanksi.trim(), highlightTokens);
@@ -1039,7 +1162,7 @@
     }
 
     // Source Document & Page Citation
-    const { dokumen, halaman } = resolveSourceInfo(rule, state.metadata);
+    const { dokumen, halaman, rawHalaman } = resolveSourceInfo(rule, state.metadata);
     if (dokumen || halaman) {
       const sourceLine = document.createElement("div");
       sourceLine.className = "source-line";
@@ -1107,8 +1230,23 @@
         });
     });
 
+    const footerActions = document.createElement("div");
+    footerActions.className = "card-footer-actions";
+
+    const pdfPage = extractPdfPageNumber(rawHalaman);
+    if (pdfPage && state.metadata && isSafePdfUrl(state.metadata.tautan_pdf)) {
+      const openPageLink = document.createElement("a");
+      openPageLink.className = "pdf-page-btn";
+      openPageLink.href = `${state.metadata.tautan_pdf.trim()}#page=${pdfPage}`;
+      openPageLink.target = "_blank";
+      openPageLink.rel = "noopener noreferrer";
+      openPageLink.textContent = `Buka PDF Hal. ${pdfPage}`;
+      footerActions.appendChild(openPageLink);
+    }
+
+    footerActions.appendChild(copyBtn);
     footer.appendChild(idSpan);
-    footer.appendChild(copyBtn);
+    footer.appendChild(footerActions);
     card.appendChild(footer);
 
     return card;
@@ -1119,14 +1257,16 @@
     card.className = "bot-answer-card";
     appendBotSenderHeader(card);
 
-    const leadEl = document.createElement("p");
-    leadEl.className = "bot-answer-lead";
-    leadEl.textContent = reply.leadText;
-    card.appendChild(leadEl);
+    if (reply.leadText) {
+      const leadEl = document.createElement("p");
+      leadEl.className = "bot-answer-lead";
+      leadEl.textContent = reply.leadText;
+      card.appendChild(leadEl);
+    }
 
     const textEl = document.createElement("p");
     textEl.className = "bot-answer-text";
-    textEl.textContent = reply.answerText;
+    appendInlineFormattedText(textEl, reply.answerText);
     card.appendChild(textEl);
 
     if (reply.noteText) {
@@ -1147,15 +1287,47 @@
     return card;
   }
 
-  function appendBotResults(summaryText, results, anchorRow, highlightTokens, reply, initialLimit) {
-    const { row, bubble } = createBotMessageRow();
-
-    if (reply) {
-      bubble.appendChild(createConversationalCard(reply));
-    }
-
+  function appendRefsDrawer(bubble, summaryText, results, highlightTokens, initialLimit, expandByDefault, toggleButtonLabel) {
     const refsWrap = document.createElement("div");
     refsWrap.className = "bot-refs-wrap";
+    const isExpandedInit = Boolean(expandByDefault);
+    refsWrap.hidden = !isExpandedInit;
+
+    if (!isExpandedInit) {
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "toggle-refs-btn";
+      toggleBtn.setAttribute("aria-expanded", "false");
+
+      const docIcon = createSvgIcon(
+        [
+          { tag: "path", attrs: { d: "M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" } },
+          { tag: "polyline", attrs: { points: "14 2 14 8 20 8" } },
+          { tag: "path", attrs: { d: "M8 13h8" } },
+          { tag: "path", attrs: { d: "M8 17h5" } }
+        ],
+        15
+      );
+      const labelSpan = document.createElement("span");
+      const closedLabel = toggleButtonLabel || `Lihat Bunyi Pasal Resmi (${results.length})`;
+      labelSpan.textContent = closedLabel;
+
+      toggleBtn.appendChild(docIcon);
+      toggleBtn.appendChild(labelSpan);
+
+      toggleBtn.addEventListener("click", () => {
+        const nextOpen = refsWrap.hidden;
+        refsWrap.hidden = !nextOpen;
+        toggleBtn.setAttribute("aria-expanded", String(nextOpen));
+        toggleBtn.classList.toggle("is-open", nextOpen);
+        labelSpan.textContent = nextOpen ? "Tutup Bunyi Pasal Resmi" : closedLabel;
+        if (nextOpen) {
+          scrollElementIntoView(refsWrap, "start");
+        }
+      });
+
+      bubble.appendChild(toggleBtn);
+    }
 
     const summaryRow = document.createElement("div");
     summaryRow.className = "bot-summary-row";
@@ -1214,8 +1386,76 @@
     }
 
     bubble.appendChild(refsWrap);
+  }
+
+  function appendBotResults(summaryText, results, anchorRow, highlightTokens, reply, initialLimit, expandByDefault) {
+    const { row, bubble } = createBotMessageRow();
+
+    if (reply) {
+      bubble.appendChild(createConversationalCard(reply));
+    }
+
+    appendRefsDrawer(bubble, summaryText, results, highlightTokens, initialLimit, expandByDefault);
     dom.chatStream.appendChild(row);
     // Scroll to the user's question so the reply starts cleanly in view
+    scrollElementIntoView(anchorRow || row, "start");
+  }
+
+  function appendClarificationResponse(clarify, results, anchorRow, highlightTokens) {
+    const { row, bubble } = createBotMessageRow();
+    const card = document.createElement("div");
+    card.className = "bot-answer-card";
+    appendBotSenderHeader(card);
+
+    const leadEl = document.createElement("p");
+    leadEl.className = "bot-answer-text";
+    appendInlineFormattedText(leadEl, clarify.leadText);
+    card.appendChild(leadEl);
+
+    if (clarify.promptText) {
+      const promptEl = document.createElement("p");
+      promptEl.className = "bot-answer-note";
+      promptEl.textContent = clarify.promptText;
+      card.appendChild(promptEl);
+    }
+
+    if (Array.isArray(clarify.options) && clarify.options.length > 0) {
+      const optsWrap = document.createElement("div");
+      optsWrap.className = "clarify-options";
+      for (const opt of clarify.options) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "clarify-chip";
+        btn.textContent = opt.label;
+        btn.addEventListener("click", () => {
+          submitQuery(opt.label, { targetRuleId: opt.ruleId });
+        });
+        optsWrap.appendChild(btn);
+      }
+      card.appendChild(optsWrap);
+    }
+
+    if (clarify.sourceText) {
+      const srcEl = document.createElement("div");
+      srcEl.className = "bot-answer-source";
+      srcEl.textContent = clarify.sourceText;
+      card.appendChild(srcEl);
+    }
+
+    appendBotBubbleFooter(card);
+    bubble.appendChild(card);
+
+    appendRefsDrawer(
+      bubble,
+      `Rincian ${results.length} pasal terkait:`,
+      results,
+      highlightTokens,
+      MAX_INITIAL_RESULTS,
+      false,
+      `Lihat Semua Bunyi Pasal (${results.length})`
+    );
+
+    dom.chatStream.appendChild(row);
     scrollElementIntoView(anchorRow || row, "start");
   }
 
@@ -1312,10 +1552,11 @@
     );
   }
 
-  function submitQuery(rawText) {
+  function submitQuery(rawText, options) {
     const query = String(rawText || "").trim();
     if (!query || !state.fuse) return;
 
+    const opts = options || {};
     setDrawerOpen(false);
 
     if (state.queryHistory[state.queryHistory.length - 1] !== query) {
@@ -1327,6 +1568,15 @@
     state.historyIndex = state.queryHistory.length;
 
     const userRow = appendUserBubble(query);
+
+    if (opts.targetRuleId) {
+      const targetRule = state.rules.find((r) => r.id === opts.targetRuleId);
+      if (targetRule) {
+        const reply = buildConversationalReply(query, [targetRule], state.metadata);
+        appendBotResults("Rujukan pasal resmi:", [targetRule], userRow, [], reply);
+        return;
+      }
+    }
 
     const matchedCat = matchCategoryCommand(query, state.categories);
     if (matchedCat) {
@@ -1342,7 +1592,8 @@
         userRow,
         [],
         reply,
-        MAX_INITIAL_RESULTS
+        MAX_INITIAL_RESULTS,
+        true
       );
       return;
     }
@@ -1370,10 +1621,16 @@
       return;
     }
 
-    const { tokens } = preprocessQuery(query);
+    const { cleaned, tokens } = preprocessQuery(query);
     const results = searchRules(state.fuse, query, state.rules);
     if (results.length === 0) {
       appendZeroResultFallback(query, userRow);
+      return;
+    }
+
+    if (shouldAskClarification(cleaned, tokens, results, intent)) {
+      const clarify = buildClarificationReply(query, results, state.metadata);
+      appendClarificationResponse(clarify, results, userRow, tokens);
       return;
     }
 

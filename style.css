@@ -682,6 +682,43 @@ html.dark .theme-toggle-btn .icon-sun {
   color: var(--text-primary);
 }
 
+.inline-pasal-ref {
+  font-weight: 700;
+  font-style: italic;
+  color: var(--accent-primary);
+}
+
+.toggle-refs-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 13px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--primary-red-border);
+  background-color: var(--bg-surface);
+  color: var(--accent-primary);
+  font-family: var(--font-heading);
+  font-size: 0.81rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+}
+
+.toggle-refs-btn:hover,
+.toggle-refs-btn:focus-visible,
+.toggle-refs-btn.is-open {
+  background-color: var(--accent-soft);
+  border-color: var(--accent-primary);
+  outline: none;
+}
+
+.toggle-refs-btn:active {
+  transform: scale(0.97);
+}
+
 .bot-answer-note {
   margin: 8px 0 0;
   font-size: 0.83rem;
@@ -741,6 +778,52 @@ html.dark .theme-toggle-btn .icon-sun {
 
 .guide-example-chip:active {
   transform: scale(0.96);
+}
+
+.clarify-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.clarify-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--primary-red-border);
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+
+.clarify-chip::after {
+  content: "›";
+  font-size: 1.05rem;
+  line-height: 1;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+.clarify-chip:hover,
+.clarify-chip:focus-visible {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #FFFFFF;
+  outline: none;
+}
+
+.clarify-chip:active {
+  transform: scale(0.985);
 }
 
 .bot-answer-source {
@@ -1037,6 +1120,37 @@ mark.hl {
   font-family: var(--font-mono);
   font-size: 0.73rem;
   color: var(--text-muted);
+}
+
+.card-footer-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pdf-page-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--primary-red-border);
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.pdf-page-btn:hover,
+.pdf-page-btn:focus-visible {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #FFFFFF;
+  outline: none;
 }
 
 .copy-btn {

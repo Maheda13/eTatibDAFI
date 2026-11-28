@@ -1,7 +1,7 @@
 /* ==========================================================================
    Service Worker — Network-First dengan Fallback Offline
    ========================================================================== */
-const CACHE_NAME = "tatib-dafi-v11";
+const CACHE_NAME = "tatib-dafi-v18";
 const CORE_ASSETS = [
   "./",
   "./index.html",
