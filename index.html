@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+  <meta id="theme-color-meta" name="theme-color" content="#F8FAFC" />
+  <meta name="description" content="Asisten pencari tata tertib santri cepat, akurat, bersumber resmi, dan bebas halusinasi." />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("maheda_portfolio_theme");
+        if (savedTheme === "dark") {
+          document.documentElement.classList.add("dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+        }
+      } catch (e) {
+        document.documentElement.classList.remove("dark");
+      }
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="./assets/logo-dafi.png" />
+  <link rel="apple-touch-icon" href="./assets/logo-dafi.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Quicksand:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <title>Tata Tertib Santri — DAFI Pesantren Al-Qur'an Science</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Ambient Glow Decorative Blobs (HomePage Design System) -->
+  <div class="ambient-blob-1" aria-hidden="true"></div>
+  <div class="ambient-blob-2" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Top Header (Sticky) -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <img src="./assets/logo-dafi.png" alt="Logo DAFI" class="brand-logo-img" />
+            <span class="brand-online-dot"></span>
+          </div>
+          <div class="brand-text">
+            <h1 id="app-title" class="brand-title">Tata Tertib Santri</h1>
+            <p id="doc-version" class="brand-subtitle">Memuat dokumen aturan...</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <a
+            id="pdf-link"
+            class="icon-btn hidden"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Buka dokumen PDF resmi (TA 2025/2026)"
+            aria-label="Buka dokumen PDF resmi"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+              <polyline points="14 2 14 8 20 8" />
+              <path d="M9 15h6" />
+              <path d="M9 11h2" />
+            </svg>
+            <span class="btn-label">PDF</span>
+          </a>
+
+          <a
+            id="pdf-archive-link"
+            class="icon-btn hidden"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Buka arsip PDF versi 2024"
+            aria-label="Buka arsip PDF versi 2024"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            <span class="btn-label-compact">2024</span>
+          </a>
+
+          <button
+            id="reset-chat-btn"
+            class="icon-btn"
+            type="button"
+            title="Bersihkan percakapan"
+            aria-label="Bersihkan percakapan"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span class="btn-label">Reset</span>
+          </button>
+
+          <button
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            type="button"
+            title="Beralih Mode Gelap/Terang"
+            aria-label="Beralih Mode Gelap/Terang"
+          >
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Stream Area (Scrollable) -->
+    <main id="chat-stream" class="chat-stream" role="log" aria-live="polite" aria-label="Percakapan pencarian tata tertib">
+      <!-- Pesan chat dirender secara dinamis melalui app.js -->
+    </main>
+
+    <!-- Bottom Dock (Sticky) -->
+    <footer class="bottom-dock">
+      <div class="dock-inner">
+        <!-- Collapsible Quick Search Drawer -->
+        <section id="category-drawer" class="category-drawer" aria-label="Pencarian Cepat" hidden>
+          <div class="drawer-header">
+            <span class="drawer-title">Pencarian Cepat</span>
+            <button id="drawer-close-btn" class="drawer-close" type="button" aria-label="Tutup daftar Pencarian Cepat">Tutup</button>
+          </div>
+          <div id="drawer-categories" class="category-list"></div>
+        </section>
+
+        <div class="dock-chips-row">
+          <button
+            id="category-toggle-btn"
+            class="category-toggle-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="category-drawer"
+            disabled
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>
+            <span>Pencarian Cepat</span>
+          </button>
+
+          <div id="quick-chips" class="quick-chips" role="toolbar" aria-label="Kata kunci cepat">
+            <!-- Chip cepat dimuat dari metadata.quick_chips -->
+          </div>
+        </div>
+
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <label for="query-input" class="sr-only">Ketik pesan atau kata kunci aturan sekolah</label>
+          <input
+            id="query-input"
+            class="query-input"
+            type="search"
+            enterkeyhint="search"
+            placeholder="Ketik pesan, misal: bolehkah bawa hp, sanksi telat..."
+            maxlength="160"
+            disabled
+          />
+          <button
+            id="send-btn"
+            class="send-btn"
+            type="submit"
+            aria-label="Cari aturan"
+            disabled
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./lib/fuse.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
