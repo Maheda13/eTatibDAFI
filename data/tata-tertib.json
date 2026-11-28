@@ -1,0 +1,1708 @@
+{
+  "metadata": {
+    "nama_sekolah": "DAFI Pesantren Al-Qur'an Science",
+    "judul_dokumen": "Tata Tertib Santri",
+    "versi": "TA 2025/2026",
+    "terakhir_diperbarui": "2025-08-09",
+    "tautan_pdf": "./assets/tata-tertib.pdf",
+    "tautan_pdf_arsip": "./assets/tata-tertib-2024.pdf",
+    "quick_chips": [
+      "Terlambat",
+      "Seragam",
+      "Rambut",
+      "HP",
+      "Laptop",
+      "Penjengukan",
+      "Izin Pulang"
+    ],
+    "sumber_dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)"
+  },
+  "aturan": [
+    {
+      "id": "DAFI-UMM-01",
+      "pasal": "Sampul, Pengesahan & Visi Misi DAFI",
+      "kategori": "Profil & Ketentuan Umum",
+      "judul": "Profil Pesantren, Alamat Kampus, Pengesahan, dan Visi Misi DAFI",
+      "isi": "DAFI Pesantren Al-Qur'an Science berlokasi di Kampus Putra (Jl. Putra Bangsa, RT.01/RW.01, Anggaswangi, Sukodono, Sidoarjo 61229) dan Kampus Putri (Sarirogo, RT.14/RW.03, Sidoarjo). Disahkan pada 9 Agustus 2025 (15 Shafar 1447 H). Visi: Terwujudnya generasi pemimpin Indonesia; hafal Al-Qur'an, berjiwa Nasionalis, berkompetensi global. Misi: (1) Membangun kinerja unggul (pembelajaran kontekstual holistik, SDM handal, tata kelola profesional / ahsanu amalan); (2) Membangun organisasi pembelajar progresif (jejaring luas, teknologi terkini, adaptif / al-Alaq); (3) Membangun budaya kontributif (sekolah model, peduli lingkungan alam & sosial / rahmatan lil alamin).",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "visi",
+        "misi",
+        "profil",
+        "alamat",
+        "anggaswangi",
+        "sarirogo",
+        "pengesahan",
+        "identitas",
+        "dafi"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. i, iv & vii (PDF hal. 1, 4 & 7)"
+      }
+    },
+    {
+      "id": "DAFI-UMM-02",
+      "pasal": "Tata Tertib Umum • Bab I Pasal 1 (1-19)",
+      "kategori": "Profil & Ketentuan Umum",
+      "judul": "Ketentuan Umum: Lembaga, Pembina (Wali Kamar/Kelas), dan Organisasi",
+      "isi": "Definisi resmi dalam tata tertib: Yayasan adalah Yayasan Pondok Pesantren Darul Fikri Sidoarjo; Pesantren adalah DAFI Pesantren Al-Qur'an Science; SMP dan MA DAFI adalah sekolah formal di lingkungan pesantren; Asrama adalah tempat tinggal dan pembinaan santri. Pembina meliputi Ustaz/Ustazah dan Musyrif/Musyrifah: Wali Kamar adalah musyrif/musyrifah penanggung jawab pembinaan di asrama, Wali Kelas adalah ustaz/ustazah penanggung jawab pembinaan di sekolah, masing-masing di bawah Kepala Kepengasuhan dan Kepala Sekolah. OSIDAFI mewadahi organisasi seluruh santri (membawahi OSIS SMP DAFI dan OSIM MA DAFI).",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "ketentuan umum",
+        "definisi",
+        "yayasan",
+        "wali kamar",
+        "wali kelas",
+        "musyrif",
+        "musyrifah",
+        "kepala kepengasuhan",
+        "kepala sekolah",
+        "asrama"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 1–2 (PDF hal. 8–9)"
+      }
+    },
+    {
+      "id": "DAFI-UMM-03",
+      "pasal": "Tata Tertib Umum • Bab I Pasal 1 (20-25)",
+      "kategori": "Profil & Ketentuan Umum",
+      "judul": "Pengertian Wajib (Rapor), Dilarang, Pergaulan Bebas, dan Restitusi",
+      "isi": "Pergaulan bebas adalah pergaulan santri dengan lawan jenis maupun sesama jenis yang tidak sesuai syariat Islam. Wajib adalah ketentuan yang harus dilakukan karena alasan syar'i/kemaslahatan pesantren (hal yang tidak wajib tidak mendapat konsekuensi langsung namun berpengaruh pada penilaian rapor). Dilarang adalah ketentuan yang harus ditinggalkan. Konsekuensi adalah akibat wajib bagi pelanggar setelah mengikuti tahapan restitusi dan amal sholih. Restitusi adalah pendekatan tanggung jawab berupa tazkiyah (teguran, nasihat santun, pengarahan), coaching (pembimbingan terarah membangun komitmen), dan perbaikan.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "wajib",
+        "dilarang",
+        "rapor",
+        "penilaian rapor",
+        "restitusi",
+        "tazkiyah",
+        "coaching",
+        "konsekuensi",
+        "pergaulan bebas"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 2 (PDF hal. 9)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-01",
+      "pasal": "Tata Tertib Umum • Bab II Pasal 1 (1-4)",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Kewajiban Shalat Lima Waktu Berjamaah dan Zikir",
+      "isi": "1. Santri wajib melaksanakan shalat lima waktu dengan berjamaah dan tepat waktu di masjid. 2. Santri wajib menghadiri masjid 5 menit sebelum adzan (dengan bell). 3. Santri wajib berzikir dan berdoa setiap selesai shalat fardhu. 4. Santri melaksanakan shalat sunnah (rawatib, qiyamullail, dhuha) sesuai target tiap jenjang.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "sholat",
+        "shalat",
+        "jamaah",
+        "berjamaah",
+        "masjid",
+        "adzan",
+        "zikir",
+        "dzikir",
+        "doa",
+        "rawatib",
+        "qiyamullail",
+        "dhuha"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 2 (PDF hal. 9)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-02",
+      "pasal": "Tata Tertib Umum • Bab II Pasal 1 (5-7) & Sekolah Bab V (11-13)",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Shalat Tarawih, Zikir Pagi Petang, Dhuha, dan Al-Kahfi",
+      "isi": "Santri wajib melaksanakan shalat tarawih berjamaah di masjid pada bulan Ramadhan, membaca zikir pagi dan petang setiap hari, serta membaca surah Al-Kahfi setiap hari Jumat berjamaah di masjid pada waktu yang telah ditentukan. Di sekolah, santri shalat dhuha sesuai jadwal serta shalat berjamaah dhuhur dan ashar.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "tarawih",
+        "ramadhan",
+        "zikir pagi",
+        "petang",
+        "al kahfi",
+        "jumat",
+        "dhuha",
+        "dhuhur",
+        "ashar"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 3 & 18 (PDF hal. 10 & 25)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-03",
+      "pasal": "Tata Tertib Umum • Bab II Pasal 2",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Kewajiban Puasa Ramadhan dan Puasa Sunnah",
+      "isi": "1. Santri wajib melaksanakan puasa Ramadhan selama satu bulan penuh, kecuali jika berhalangan untuk berpuasa karena uzur yang syar'i. 2. Apabila berhalangan karena uzur yang syar'i, santri wajib mengganti puasa Ramadhan yang ditinggalkannya. 3. Santri melaksanakan puasa sunnah yang ditetapkan pesantren.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "puasa",
+        "ramadhan",
+        "qadha",
+        "uzur",
+        "puasa sunnah"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 3 (PDF hal. 10)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-04",
+      "pasal": "Tata Tertib Umum • Bab II Pasal 3",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Syarat Kelulusan Hafalan Al-Qur'an dan Penjagaan Mushaf",
+      "isi": "Santri wajib memiliki, menjaga mushaf dengan rapi, serta menghafal sesuai kaidah tajwid. Syarat kelulusan hafalan: SMP DAFI Bilingual (5 Juz), SMP DAFI Peminatan Tahfizh (30 Juz), MA DAFI Bilingual/Azhary (5 juz baru berbeda dari jenjang sebelumnya; atau tertashih 30 Juz jika sudah hafal 30 Juz saat masuk MA), MA DAFI Peminatan Tahfizh (30 Juz).",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "hafalan",
+        "tahfizh",
+        "tahfidz",
+        "alquran",
+        "quran",
+        "mushaf",
+        "juz",
+        "kelulusan",
+        "syarat lulus",
+        "target tahfizh",
+        "bilingual",
+        "azhary"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 3 (PDF hal. 10)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-05",
+      "pasal": "Tata Tertib Kepengasuhan • Bab I",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Ketentuan Ta'lim dan Halaqoh Tahfidz",
+      "isi": "1. Santri wajib mengikuti ta'lim dan halaqoh tahfidz pada jam dan tempat yang telah ditentukan. 2. Santri wajib membawa kitab, Al-Qur'an, dan buku catatan untuk kegiatan ta'lim dan halaqoh tahfidz. 3. Santri berpakaian sopan dan rapi sesuai ketentuan. 4. Santri wajib hadir 5 menit sebelum ta'lim dan halaqoh tahfidz dimulai.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "talim",
+        "ta'lim",
+        "halaqoh",
+        "tahfidz",
+        "tahfizh",
+        "kitab",
+        "hadir",
+        "telat halaqoh"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 19 (PDF hal. 26)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-06",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian A No. 1",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Pelanggaran: Terlambat Shalat Jama'ah",
+      "isi": "Santri terlambat melaksanakan shalat berjama'ah di masjid.",
+      "sanksi": "Tilawah dengan tartil 1 halaman dan harus berada di shaf pertama pada shalat selanjutnya dengan menuliskan ayat Al-Qur'an yang dibaca di form yang disediakan oleh OSIDAFI bidang keibadahan.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "telat sholat",
+        "terlambat shalat",
+        "jamaah",
+        "masjid",
+        "masbuq",
+        "shaf pertama"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 26 (PDF hal. 33)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-07",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian A No. 2",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Pelanggaran: Tidak Shalat Berjamaah Tanpa Izin Syar'i",
+      "isi": "Santri tidak melaksanakan shalat berjamaah di masjid tanpa ada izin syar'i.",
+      "sanksi": "Melaksanakan shalat di shaf 1 selama satu pekan dan meminta tanda tangan kepada wali kelas atau wali kamar.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "tidak sholat",
+        "tidak shalat",
+        "bolos sholat",
+        "jamaah",
+        "masjid",
+        "tanpa izin"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 26 (PDF hal. 33)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-08",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian A No. 3-4",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Pelanggaran: Tidak Tarawih Berjamaah atau Tidak Baca Al-Kahfi",
+      "isi": "Santri tidak melakukan shalat sunnah tarawih berjamaah atau tidak membaca surah Al-Kahfi pada hari Jum'at.",
+      "sanksi": "Tidak tarawih: melakukan shalat tarawih secara mandiri dan memimpin tadarus Al-Qur'an selama 2 hari. Tidak baca Al-Kahfi: menulis 10 ayat pertama dan 10 ayat terakhir surah Al-Kahfi.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "tarawih",
+        "al kahfi",
+        "jumat",
+        "tadarus"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 26 (PDF hal. 33)"
+      }
+    },
+    {
+      "id": "DAFI-IBD-09",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian A No. 5-6",
+      "kategori": "Ibadah & Tahfizh",
+      "judul": "Pelanggaran Berat: Meninggalkan Shalat Wajib atau Puasa Ramadhan",
+      "isi": "Santri meninggalkan shalat wajib atau meninggalkan puasa Ramadhan secara sengaja tanpa alasan yang syar'i.",
+      "sanksi": "Berat dengan restitusi, meminta nasihat langsung kepada Mudir Pesantren, mentaujihkan nasihat yang diterima setelah shalat dhuhur berjamaah, dan membuat mind mapping tentang kewajiban shalat/puasa Ramadhan serta ditempel di mading sekolah.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "tinggal sholat",
+        "tidak sholat wajib",
+        "tidak puasa",
+        "batal puasa",
+        "puasa ramadhan",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 26–27 (PDF hal. 33–34)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-01",
+      "pasal": "Tata Tertib Umum • Bab III Pasal 1 (1-6, 9)",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Adab Islami, Pergaulan, Agenda Putra-Putri, Aspirasi, dan Ketenangan",
+      "isi": "Santri wajib berakhlak Islami dan menjaga ketenangan di masjid, asrama, kelas, serta majelis lainnya. Santri dilarang melakukan pergaulan bebas dengan lawan jenis maupun sesama jenis (tatap muka, surat, telepon, HP, media sosial, dll). Santri boleh membuat agenda terpisah antara putra dan putri atas persetujuan pihak pesantren, serta boleh menghadiri pertemuan putra-putri dalam acara resmi pesantren dengan pendamping yang ditunjuk. Aspirasi disampaikan melalui kotak kritik dan saran OSIS/OSIM/OSIDAFI secara santun.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "adab",
+        "akhlak",
+        "sopan santun",
+        "pergaulan bebas",
+        "agenda putra putri",
+        "pertemuan",
+        "pendamping",
+        "aspirasi",
+        "kritik saran",
+        "gaduh",
+        "tenang"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 4 (PDF hal. 11)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-02",
+      "pasal": "Tata Tertib Umum • Bab III Pasal 1 (7-8)",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Larangan Pesta Tidak Islami dan Tempat Terlarang",
+      "isi": "Santri dilarang mengadakan pesta ulang tahun dan perayaan tidak Islami, serta dilarang memasuki bioskop, diskotik, bar, tempat prostitusi, klub malam, konser musik, pertandingan olahraga terbuka, tempat permainan judi, arena bilyard, rental playstation, warnet, toko rokok elektrik/tembakau/miras, dan tempat kesyirikan kecuali alasan syar'i dengan izin pihak sekolah/kepengasuhan saat di lingkungan DAFI atau izin orang tua saat berada di rumah.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "ulang tahun",
+        "ultah",
+        "bioskop",
+        "diskotik",
+        "bar",
+        "ps",
+        "playstation",
+        "warnet",
+        "konser",
+        "pertandingan olahraga",
+        "bilyard",
+        "dukun"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 4 (PDF hal. 11)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-03",
+      "pasal": "Tata Tertib Umum • Bab III Pasal 3-4",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Adab Makan Minum, Atribut Kebanggaan, dan Larangan Geng",
+      "isi": "Santri makan dan minum pada waktu dan tempat yang ditentukan, merawat peralatan makan sendiri, dan dilarang pinjam-meminjam alat makan. Atribut kebanggaan pribadi yang diizinkan di antaranya atlet olahraga, ilmuwan, ulama, pendakwah, klub olahraga, dan komunitas positif, dengan syarat tidak menunjukkan sikap fanatisme berlebihan. Santri dilarang membuat/mengikuti kelompok (geng), berkelahi, dan berbuat sewenang-wenang.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "makan",
+        "minum",
+        "piring",
+        "gelas",
+        "pinjam alat makan",
+        "geng",
+        "fanatik",
+        "atribut",
+        "atribut kebanggaan",
+        "klub olahraga"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 6 (PDF hal. 13)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-04",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 5",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Budaya 5S, Salam, dan Ukhuwah Islamiyah",
+      "isi": "Santri wajib membudayakan 5S (senyum, salam, sapa, salim, santun), mengucapkan salam saat masuk ruangan/bertemu, menghormati orang tua, ustaz/ustazah, wali kamar, dan yang lebih tua, menyayangi yang lebih muda, serta membantu santri yang sakit atau terkena musibah.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "5s",
+        "senyum",
+        "salam",
+        "sapa",
+        "salim",
+        "santun",
+        "ukhuwah",
+        "sopan",
+        "hormati guru"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 10 (PDF hal. 17)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-05",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian B No. 1",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran: Berkata Kotor dan Berperilaku Tidak Sopan",
+      "isi": "Santri berkata kotor, berbicara kasar, atau berperilaku tidak sopan.",
+      "sanksi": "Tilawah dengan tartil 1 halaman.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "kata kotor",
+        "misuh",
+        "kasar",
+        "tidak sopan",
+        "bicara kotor",
+        "umpatan"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 27 (PDF hal. 34)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-06",
+      "pasal": "Tata Tertib Sekolah • Bab V (19) & Kategori Pelanggaran • Bab III Bagian D No. 18",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran: Mengejek, Mengolok-olok, dan Mengancam (Bullying)",
+      "isi": "Santri mengejek, mengolok-olok, berkata kotor, dan mengancam sesama santri atau melakukan perundungan (bullying) secara verbal maupun non-verbal.",
+      "sanksi": "Meminta maaf kepada yang diolok-olok dan membuat pernyataan tidak akan mengulangi lagi serta memberikan taujih di hadapan teman-teman dalam forum yang ditentukan ustaz/ustazah.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "bully",
+        "bullying",
+        "perundungan",
+        "mengejek",
+        "ejek",
+        "olok",
+        "ancam",
+        "mengancam"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 18 & 31–32 (PDF hal. 25 & 38–39)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-07",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian B No. 6 & 8",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran Berat: Mengunjungi Tempat Terlarang atau Berpacaran",
+      "isi": "Santri mengunjungi tempat terlarang (diskotik, bar, dll) atau bertemu dengan lawan jenis dengan tujuan berpacaran.",
+      "sanksi": "Tempat terlarang: Berat dengan restitusi, nasihat Mudir Pesantren, taujih setelah dhuhur, dan tasmi' 2 juz sekali duduk. Berpacaran: Berat dengan restitusi, tidak diizinkan keluar pesantren meskipun saat penjengukan dan tidak mengakses HP/Laptop selama 1 bulan.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "pacaran",
+        "berpacaran",
+        "lawan jenis",
+        "diskotik",
+        "bar",
+        "tempat terlarang",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 28 (PDF hal. 35)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-08",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian B No. 9-10",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran Berat Tanpa Restitusi: Pelecehan atau Penyimpangan Seksual",
+      "isi": "Santri melakukan pelecehan seksual, penyimpangan seksual, LGBT, atau pergaulan bebas.",
+      "sanksi": "Berat tanpa restitusi (Surat Peringatan Terakhir/SPT, pemanggilan orang tua, dan dikembalikan kepada orang tua).",
+      "poin": null,
+      "tingkat": "Berat Tanpa Restitusi",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "pelecehan",
+        "seksual",
+        "lgbt",
+        "pergaulan bebas",
+        "asusila",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 28 (PDF hal. 35)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-09",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 19-21",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran Berat: Keterangan Palsu, Fitnah, dan Tidak Hormat ke Pengasuh",
+      "isi": "Santri membuat keterangan palsu/berbohong, menyebarkan fitnah, atau melakukan tindakan ketidakhormatan kepada pimpinan pesantren, ustaz/ustazah, musyrif/musyrifah beserta keluarganya (tulisan, isyarat, gerak-gerik, dll).",
+      "sanksi": "Berat dengan restitusi, meminta maaf, membuat pernyataan tidak mengulangi; untuk bohong/fitnah membuat quotes positif di mading & taujih; untuk ketidakhormatan membeli buku tema tertentu dan mengumpulkan rangkumannya.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "bohong",
+        "berbohong",
+        "palsu",
+        "keterangan palsu",
+        "fitnah",
+        "tidak hormat",
+        "durhaka",
+        "ustaz",
+        "ustazah"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 32–33 (PDF hal. 39–40)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-10",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 22",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Pelanggaran Berat: Konten Pornografi",
+      "isi": "Santri menonton film/video porno, membaca/melihat konten porno, atau membuat gambar yang mengarah ke konten porno.",
+      "sanksi": "Berat dengan restitusi, media yang digunakan disita oleh ustaz/ustazah, dilarang menggunakan HP/Laptop selama 6 bulan pembelajaran efektif, dan Tasmi' 2 juz secara tartil sekali duduk.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "porno",
+        "pornografi",
+        "bokep",
+        "konten negatif",
+        "video porno",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 33 (PDF hal. 40)"
+      }
+    },
+    {
+      "id": "DAFI-AKH-11",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 4 (1-7, 17, 24, 26-27)",
+      "kategori": "Akhlak & Ketertiban",
+      "judul": "Keamanan, Pelaporan Barang Hilang/Temuan, Kegaduhan, dan Pengaduan Masalah",
+      "isi": "Santri bertanggung jawab atas keamanan diri, barang pribadi, dan fasilitas pesantren, serta wajib melaporkan potensi gangguan keamanan. Jika kehilangan atau menemukan barang milik orang lain, wajib melapor ke ustaz/ustazah, musyrif/musyrifah, atau bagian keamanan. Santri dilarang membuat kegaduhan, mengintip dan mengganggu kenyamanan santri lain, bekerja sama dalam kejahatan, maupun berkegiatan yang merugikan pesantren dan melanggar hukum. Permasalahan pribadi atau kelompok diadukan ke wali kelas, wali kamar, atau petugas yang ditentukan.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "keamanan",
+        "barang hilang",
+        "kehilangan",
+        "menemukan barang",
+        "mengintip",
+        "gaduh",
+        "kegaduhan",
+        "mengadu",
+        "pengaduan",
+        "lapor"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 8–10 (PDF hal. 15–17)"
+      }
+    },
+    {
+      "id": "DAFI-PAK-01",
+      "pasal": "Tata Tertib Umum • Bab III Pasal 2 (1-7, 21) & Kategori Pelanggaran • Bab III Bagian B No. 2, 5",
+      "kategori": "Pakaian, Seragam & Rambut",
+      "judul": "Ketentuan Umum Berpakaian Syar'i, Seragam Angkatan, dan Aksesoris",
+      "isi": "Santri wajib menuliskan nama di semua pakaian/barang. Pakaian wajib menutup aurat, tidak menyerupai lawan jenis, longgar, bersih, rapi, tidak transparan, tidak tasyabuh, dan tidak bergambar makhluk hidup. Diperbolehkan membuat seragam angkatan/klub seizin Pimpinan Pesantren. Dilarang memakai celana pendek di atas lutut (di kamar maupun depan umum), atribut ideologi terlarang, serta aksesoris gelang/kalung/cincin kecuali alasan medis.",
+      "sanksi": "Aksesoris gelang/kalung/cincin disita oleh ustaz/ustazah (Pelanggaran Ringan). Pakaian tidak sesuai syar'i: menggunakan seragam sesuai ketentuan & merapikan fasilitas masjid pada hari itu (Pelanggaran Sedang).",
+      "poin": null,
+      "tingkat": "Ringan - Sedang",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "pakaian",
+        "baju",
+        "syari",
+        "syar'i",
+        "aurat",
+        "celana pendek",
+        "seragam angkatan",
+        "seragam klub",
+        "aksesoris",
+        "gelang",
+        "kalung",
+        "cincin",
+        "perhiasan",
+        "nama baju"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 5–6 & 27–28 (PDF hal. 12–13 & 34–35)"
+      }
+    },
+    {
+      "id": "DAFI-PAK-02",
+      "pasal": "Tata Tertib Sekolah • Bab IV (1-9), Lampiran 2 & Kategori Pelanggaran • Bab III Bagian C No. 5",
+      "kategori": "Pakaian, Seragam & Rambut",
+      "judul": "Jadwal & Desain Seragam Sekolah, Badge, Ikat Pinggang, Kaos Kaki, Sepatu",
+      "isi": "Senin-Selasa: baju putih ber-badge sekolah, celana/rok biru, kerudung putih (putri). Rabu-Kamis: baju identitas/khusus sekolah (rok kotak-kotak merah untuk putri). Jumat-Sabtu: Pramuka lengkap. Desain Lampiran 2: baju ber-badge kelas, badge nama, serta badge logo khusus MA/SMP; putri berlengan manset 15 cm, saku rok 15 cm, rok wiru menggunakan obat dengan pinggang samping berkaret. Santri putra berikat pinggang hitam standar dan berdasi. Kaos kaki putri minimal setengah betis + legging longgar; putra minimal di atas mata kaki. Sepatu dominan hitam. Jam olahraga wajib berseragam & bersepatu.",
+      "sanksi": "Tidak memakai seragam sesuai ketentuan: menggunakan seragam sesuai ketentuan serta membersihkan dan merapikan fasilitas masjid pada hari itu juga.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "seragam",
+        "desain seragam",
+        "baju putih",
+        "batik",
+        "identitas",
+        "pramuka",
+        "dasi",
+        "ikat pinggang",
+        "sabuk",
+        "sepatu",
+        "kaos kaki",
+        "kaus kaki",
+        "legging",
+        "badge",
+        "manset",
+        "rok wiru",
+        "olahraga"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 17, 29 & 40 (PDF hal. 24, 36 & 47)"
+      }
+    },
+    {
+      "id": "DAFI-PAK-03",
+      "pasal": "Tata Tertib Umum • Bab III Pasal 2 (5, 10-13, 18), Lampiran 4 & Kategori Pelanggaran • Bab III Bagian B No. 3-4",
+      "kategori": "Pakaian, Seragam & Rambut",
+      "judul": "Ketentuan Rambut Santri Putra & Putri (Larangan Gondrong, Qoza', Mewarnai)",
+      "isi": "Santri putra wajib berambut pendek, sopan, dan rapi sesuai lampiran, serta dilarang bermodel qoza' (potongan tidak rata sebagian tipis/gundul sebagian panjang). Potong gundul boleh karena alasan yang dibenarkan. Santri putri dilarang berambut cepak/menyerupai laki-laki. Dilarang mewarnai rambut kecuali alasan syar'i. Pemeriksaan rambut dilakukan setiap hari Senin.",
+      "sanksi": "Berambut panjang/gondrong (putra): rambut dipotong pendek rapi saat itu juga sesuai ketentuan. Mewarnai rambut tanpa alasan syar'i: rambut dipotong pada bagian yang diwarnai.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "rambut",
+        "gondrong",
+        "panjang",
+        "qoza",
+        "qaza",
+        "cepak",
+        "semir",
+        "cat rambut",
+        "warnai rambut",
+        "cukur",
+        "potong rambut",
+        "gundul",
+        "senin"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 5–6, 27 & 42 (PDF hal. 12–13, 34 & 49)"
+      }
+    },
+    {
+      "id": "DAFI-PAK-04",
+      "pasal": "Tata Tertib Kepengasuhan • Bab VIII & Umum Pasal 2 (8-9, 14-15)",
+      "kategori": "Pakaian, Seragam & Rambut",
+      "judul": "Aturan Berpakaian Santri Putra di Asrama, Shalat, Olahraga, dan Tidur",
+      "isi": "Shalat & kegiatan asrama: baju takwa, jas, kemeja, atau jubah; wajib bersarung dan berkopiah pada Maghrib, Isya', Subuh, dan Jumat; dilarang celana training, kaos oblong bergambar/bertulis, hoodie, jaket. Di dalam/luar kamar: kaos sopan menutup aurat; dilarang singlet dan pakaian ketat/legging. Berolahraga: wajib memakai pakaian olahraga dan alas kaki; dilarang memakai seragam sekolah atau baju khusus shalat. Tidur: kaos/celana tidur panjang minimal di bawah lutut dan bersabuk. Keluar Senin-Kamis & penjengukan: pakaian syar'i sopan, dilarang seragam sekolah/kaos oblong.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "putra",
+        "sarung",
+        "kopiah",
+        "peci",
+        "baju takwa",
+        "singlet",
+        "kaos oblong",
+        "hoodie",
+        "jaket",
+        "olahraga",
+        "alas kaki",
+        "celana tidur",
+        "pakaian asrama"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 5 & 21–22 (PDF hal. 12 & 28–29)"
+      }
+    },
+    {
+      "id": "DAFI-PAK-05",
+      "pasal": "Tata Tertib Kepengasuhan • Bab IX, Umum Pasal 2 (16-20) & Lampiran 3",
+      "kategori": "Pakaian, Seragam & Rambut",
+      "judul": "Aturan Berpakaian Santri Putri (Gamis, Tunik, Kerudung, Legging, Kamar)",
+      "isi": "Santri putri wajib berbusana muslimah setiap keluar kamar dan bermukena saat shalat 5 waktu. Ukuran standar: tunik maksimal 5 cm di atas lutut, rok lebar bentuk A, kerudung segi empat lebar 130 cm / kerudung kaos sesiku, legging hingga tumit, kaos kaki 10-15 cm di atas mata kaki. Muhadharah: gamis hitam & kerudung putih + kaos kaki. Keluar asrama: wajib legging, berkaos kaki, tidak boleh outer dengan kaos pendek. Di kamar tidur: wajib celana panjang (boleh kaos lengan pendek atau daster tetap bercelana panjang minimal di bawah lutut). Perhiasan dilarang kecuali anting (berdasarkan dalil QS. Al-Ahzab: 59 di Lampiran 3).",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "putri",
+        "muslimah",
+        "gamis",
+        "tunik",
+        "rok",
+        "kerudung",
+        "jilbab",
+        "mukena",
+        "legging",
+        "daster",
+        "muhadharah",
+        "anting",
+        "kaos kaki",
+        "kaus kaki"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 6, 22 & 41 (PDF hal. 13, 29 & 48)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-01",
+      "pasal": "Tata Tertib Sekolah • Bab I",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Hak-Hak Santri di Sekolah",
+      "isi": "1. Berhak menerima pelajaran selama tidak melanggar dan menjalani konsekuensi tatib. 2. Berhak mendapat pelayanan penggunaan sarana prasarana sekolah. 3. Berhak mendapat perlakuan yang sama selama tidak melanggar. 4. Santri berprestasi berhak mendapat penghargaan. 5. Berhak mendapat pendampingan guru mapel saat tugas menggunakan HP/laptop dan internet.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "hak",
+      "kata_kunci": [
+        "hak",
+        "hak santri",
+        "pelajaran",
+        "penghargaan",
+        "prestasi",
+        "pendampingan",
+        "sarana"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 15 (PDF hal. 22)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-02",
+      "pasal": "Tata Tertib Sekolah • Bab III (1-6, 8) & Kategori Pelanggaran • Bab III Bagian C No. 1",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Jam Hadir Sekolah (06.55–15.30 WIB) dan Adab Pembelajaran",
+      "isi": "Santri wajib hadir di sekolah pukul 06.55 WIB dan pulang pukul 15.30 WIB. Jika terlambat masuk sekolah, wajib melapor keterangan ke guru piket/BK untuk izin ikut pembelajaran. Ketua kelas wajib melapor ke guru piket jika 5 menit setelah bel guru belum masuk. Santri wajib membawa perlengkapan belajar (Al-Qur'an, buku pegangan, catatan, alat tulis), tidak tidur, dan tidak bergurau saat belajar.",
+      "sanksi": "Terlambat datang/masuk kelas (Ringan): datang lebih awal di hari berikutnya, membersihkan taman sekolah, dan mengumpulkan resume materi pembelajaran yang tidak diikuti.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "telat",
+        "terlambat",
+        "jam masuk",
+        "06.55",
+        "15.30",
+        "pulang sekolah",
+        "guru piket",
+        "bk",
+        "ketua kelas",
+        "perlengkapan belajar",
+        "tidur di kelas"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 15–16 & 28 (PDF hal. 22–23 & 35)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-03",
+      "pasal": "Tata Tertib Sekolah • Bab III (13, 15-16) & Pelanggaran C (2)",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Izin Tidak Masuk, Keluar Kelas, Bolos Pelajaran, dan Status Alpha",
+      "isi": "Wali kamar menyerahkan surat izin santri yang tidak masuk sekolah kepada wali kelas melalui petugas. Santri dilarang keluar kelas tanpa izin guru pengampu. Santri yang tidak mengikuti KBM di kelas selama satu hari tanpa keterangan yang dapat dipertanggungjawabkan terhitung Alpha (A).",
+      "sanksi": "Tidak mengikuti pelajaran 1 jam dan kelipatannya (Ringan): taujih tentang kerugian meninggalkan pelajaran di masjid setelah shalat dhuhur selama 5 menit dan mengumpulkan resume materi pelajaran yang tidak diikuti.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "alpa",
+        "alpha",
+        "bolos",
+        "tidak masuk",
+        "izin sakit",
+        "surat izin",
+        "keluar kelas",
+        "kabur",
+        "mangkir"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 16 & 29 (PDF hal. 23 & 36)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-04",
+      "pasal": "Tata Tertib Sekolah • Bab III (14) & Pelanggaran C (6)",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Larangan Menyontek dan Kecurangan saat Ujian",
+      "isi": "Santri dilarang berlaku curang atau mencontek pada waktu ujian.",
+      "sanksi": "Berat dengan restitusi, mengulang ujian, dan mengerjakan ujian di ruang lain yang telah ditentukan.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "nyontek",
+        "mencontek",
+        "menyontek",
+        "curang",
+        "ujian",
+        "ulangan",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 16 & 29 (PDF hal. 23 & 36)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-05",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian C No. 3-4",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Pelanggaran: Tidak Mengikuti Upacara atau Senam Tanpa Izin",
+      "isi": "Santri tidak mengikuti upacara bendera dengan sengaja atau tidak ikut senam tanpa izin.",
+      "sanksi": "Tidak ikut upacara: menjadi petugas upacara pada pekan selanjutnya. Tidak ikut senam: melakukan senam secara mandiri.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "upacara",
+        "senam",
+        "bolos upacara",
+        "petugas upacara"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 29 (PDF hal. 36)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-06",
+      "pasal": "Tata Tertib Sekolah • Bab VI",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Ketentuan Mengikuti Ekstrakurikuler",
+      "isi": "1. Santri wajib mengikuti minimal 1 ekstrakurikuler pilihan. 2. Wajib menggunakan atribut lengkap ekstrakurikuler. 3. Wajib mengikuti seluruh rangkaian kegiatan dan menaati peraturannya. 4. Wajib datang 10 menit sebelum kegiatan ekstrakurikuler dimulai sesuai jadwal.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "ekskul",
+        "ekstrakurikuler",
+        "atribut ekskul",
+        "telat ekskul"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 18 (PDF hal. 25)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-07",
+      "pasal": "Tata Tertib Umum • Bab IV Pasal 1 & Kategori Pelanggaran • Bab III Bagian D No. 4",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Ketentuan Buku Bacaan dan Larangan Bacaan Negatif",
+      "isi": "Santri membaca buku/bacaan di perpustakaan dan memiliki buku penunjang belajar. Dilarang membaca, membawa, memiliki, menyimpan, atau meminjamkan buku non-penunjang belajar (kecuali motivasi/bacaan Islami non-roman, non-pornografi, non-radikal/provokatif, tidak bertanda 17+). Komik hanya diperbolehkan yang bernilai edukasi.",
+      "sanksi": "Membawa/membaca buku atau bacaan berkonten negatif/menyimpang (Ringan): buku, majalah, koran, atau bacaan disita oleh ustaz/ustazah.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "buku",
+        "novel",
+        "komik",
+        "majalah",
+        "bacaan",
+        "roman",
+        "17 tahun",
+        "perpustakaan"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 6–7 & 30 (PDF hal. 13–14 & 37)"
+      }
+    },
+    {
+      "id": "DAFI-SKL-08",
+      "pasal": "Tata Tertib Sekolah • Bab II & Bab V (1-13)",
+      "kategori": "Pembelajaran & Sekolah",
+      "judul": "Kewajiban Santri dan Pembiasaan Harian di Lingkungan Sekolah",
+      "isi": "Di sekolah, santri wajib beribadah sesuai ajaran Islam, menaati tatib SMP/MA Darul Fikri Sidoarjo, menjaga sopan santun, menjaga nama baik sekolah, mengikuti seluruh rangkaian kegiatan sekolah, serta menggunakan fasilitas sekolah sesuai SOP. Pembiasaan harian di sekolah: berdoa sebelum dan selesai pembelajaran, shalat dhuha sesuai jadwal, shalat berjamaah dhuhur dan ashar beserta zikir dan doa, serta membaca surah Al-Kahfi pada hari Jumat.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "kewajiban sekolah",
+        "nama baik",
+        "fasilitas sekolah",
+        "sop sekolah",
+        "doa belajar",
+        "dhuha",
+        "dhuhur",
+        "ashar",
+        "persaudaraan"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 15 & 17–18 (PDF hal. 22 & 24–25)"
+      }
+    },
+    {
+      "id": "DAFI-ELK-01",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 4 (12-14) & Kepengasuhan Bab V (3)",
+      "kategori": "HP, Laptop & Elektronik",
+      "judul": "Aturan Kepemilikan Laptop, Larangan HP, dan Speaker Al-Qur'an",
+      "isi": "Santri diwajibkan membawa laptop untuk menunjang pembelajaran sesuai SOP. Santri TIDAK diperbolehkan membawa handphone (HP) kecuali telah mendapatkan izin khusus sesuai SOP. Santri diperbolehkan membawa speaker Al-Qur'an setelah mendapat izin kepala kepengasuhan. Saat kedatangan di pesantren, santri wajib menitipkan barang elektronik kepada petugas.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "hp",
+        "handphone",
+        "ponsel",
+        "laptop",
+        "speaker",
+        "murottal",
+        "elektronik",
+        "titip elektronik"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 9 & 20 (PDF hal. 16 & 27)"
+      }
+    },
+    {
+      "id": "DAFI-ELK-02",
+      "pasal": "Tata Tertib Sekolah • Bab III (7, 9-12) & Ketentuan Umum (26)",
+      "kategori": "HP, Laptop & Elektronik",
+      "judul": "Prosedur Peminjaman & Penggunaan HP/Laptop di Sekolah dan Jam Asrama",
+      "isi": "Ketua kelas (perwakilan kelas) wajib mendapat izin wali kelas dan guru mapel jika ada tugas kelas memakai laptop/HP dan internet. Penggunaan HP/laptop dan internet di jam istirahat 1 dan 2 wajib seizin wali kelas/guru dengan membawa kartu peminjaman HP/laptop bertanda tangan wali kelas dan kunci lemari dari wali kelas, lalu wajib dikembalikan & dikunci kembali. Untuk jam asrama (lomba, daftar sekolah, beasiswa, keperluan penting), wajib surat izin bertanda tangan wali kelas dan wali kamar, lalu langsung dikembalikan ke wali kamar dan diserahkan kembali ke wali kelas keesokan harinya.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "hp",
+        "laptop",
+        "pinjam hp",
+        "kartu peminjaman",
+        "lemari laptop",
+        "internet",
+        "istirahat",
+        "jam asrama",
+        "lomba",
+        "wali kelas",
+        "wali kamar"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 2 & 16 (PDF hal. 9 & 23)"
+      }
+    },
+    {
+      "id": "DAFI-ELK-03",
+      "pasal": "Tata Tertib Kepengasuhan • Bab VII (1-3) & VI (5)",
+      "kategori": "HP, Laptop & Elektronik",
+      "judul": "Penggunaan Alat Elektronik di Asrama & HP Inventaris Penjengukan",
+      "isi": "Santri boleh memakai alat elektronik di jam kepengasuhan untuk penugasan sekolah/lomba/try out dengan surat izin sekolah dari wali kelas, lalu wajib dititipkan kembali ke wali kamar tepat waktu. Santri yang tidak dijenguk saat jadwal penjengukan boleh menghubungi orang tua memakai Handphone inventaris asrama sesuai SOP dan batas waktu.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "hp inventaris",
+        "telepon orang tua",
+        "alat elektronik",
+        "wamar",
+        "wali kamar",
+        "try out",
+        "lomba"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 20–21 (PDF hal. 27–28)"
+      }
+    },
+    {
+      "id": "DAFI-ELK-04",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 4 (11, 15) & Kategori Pelanggaran • Bab III Bagian D No. 5, 10",
+      "kategori": "HP, Laptop & Elektronik",
+      "judul": "Larangan Barang Elektronik/Mainan Tidak Mendidik dan Alat Musik",
+      "isi": "Santri dilarang membawa atau memiliki heater, TV, Game Watch, PS, modem, alat musik pribadi, dan permainan elektronik/non-elektronik yang tidak mendidik (rincian mainan terlarang: catur, kartu remi, uno, monopoli, ular tangga, dan domino).",
+      "sanksi": "Alat musik/mainan disita oleh ustaz atau ustazah yang mengetahui (Pelanggaran Ringan).",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "heater",
+        "tv",
+        "game watch",
+        "ps",
+        "modem",
+        "alat musik",
+        "gitar",
+        "catur",
+        "kartu remi",
+        "uno",
+        "monopoli",
+        "ular tangga",
+        "domino",
+        "mainan"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 9 & 30 (PDF hal. 16 & 37)"
+      }
+    },
+    {
+      "id": "DAFI-ELK-05",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 15-17",
+      "kategori": "HP, Laptop & Elektronik",
+      "judul": "Pelanggaran: Penggunaan HP, Laptop, atau Media Sosial Tanpa Izin",
+      "isi": "Menggunakan HP dan laptop tanpa izin, menggunakan media sosial tanpa izin, atau menggunakan laptop untuk mengakses hal negatif dan tidak sesuai tugas guru.",
+      "sanksi": "HP/Laptop tanpa izin: disita oleh ustaz/ustazah selama 2 bulan, merangkum 1 buku bacaan bertema tertentu dan mempresentasikan saat bina kelas. Media sosial / akses negatif di laptop: mengumpulkan rangkuman buku yang ditentukan dan mempresentasikan saat bina kelas.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "hp",
+        "handphone",
+        "laptop",
+        "medsos",
+        "media sosial",
+        "sita hp",
+        "sita laptop",
+        "tanpa izin",
+        "bina kelas"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 31 (PDF hal. 38)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-01",
+      "pasal": "Tata Tertib Umum • Bab IX Pasal 1 & Bab XI Pasal 2",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Aturan Keluar Lingkungan Pesantren (Keperluan Mendesak & Radius)",
+      "isi": "Santri wajib izin resmi wali kamar atau ustaz/ustazah dan berpakaian Islami jika keluar pesantren. Untuk keperluan mendesak: asrama Anggaswangi maksimal radius 500 meter, asrama Sarirogo maksimal radius 150 meter. Waktu keluar putri: maksimal 1 jam di sore hari (+1 jam di pagi hari khusus Ahad). Waktu keluar putra: sore hari Senin dan Kamis (hari lain hanya untuk kepentingan mendesak atas izin wali kamar).",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "keluar pesantren",
+        "izin keluar",
+        "anggaswangi",
+        "sarirogo",
+        "radius",
+        "500 meter",
+        "150 meter",
+        "senin kamis",
+        "ahad"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 11 & 13 (PDF hal. 18 & 20)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-02",
+      "pasal": "Tata Tertib Umum • Bab XI Pasal 1",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Sebab dan Prosedur Perizinan Khusus Pulang",
+      "isi": "Izin khusus diberikan untuk: (1) Kematian keluarga inti/kakek-nenek/paman-bibi/sepupu (maks 3 hari); (2) Pernikahan keluarga tsb (maks 2 hari); (3) Sakit keras orang tua/kakek-nenek/saudara kandung (maks 3 hari) atau paman/bibi (maks 1 hari); (4) Berobat rujukan sesuai batas dokter; (5) Haji/umroh orang tua (maks 2 hari) atau santri; (6) Wisuda keluarga inti/kakek-nenek (maks 1 hari); (7) Survei pendidikan lanjutan sesuai SOP. Orang tua mengajukan langsung ke wali kamar (telp/WA), dibuktikan surat tertulis, dan wajib lapor kembali menyerahkan kartu izin.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "izin pulang",
+        "perizinan khusus",
+        "sakit",
+        "kematian",
+        "meninggal",
+        "pernikahan",
+        "haji",
+        "umroh",
+        "wisuda",
+        "berobat",
+        "kartu izin"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 12–13 (PDF hal. 19–20)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-03",
+      "pasal": "Tata Tertib Umum • Bab IX Pasal 2, Bab XI Pasal 3 & Kepengasuhan Bab V (1-2)",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Ketentuan Perpulangan Santri, Kedatangan, Kegiatan Luar, dan Masa Libur",
+      "isi": "Santri dianjurkan pulang pada libur yang ditentukan sesuai prosedur dan kembali sesuai jadwal kedatangan dengan barang bawaan sesuai ketentuan. Santri putra boleh pulang/datang sendiri seizin orang tua/wali, sedangkan santri putri WAJIB diantar dan dijemput oleh orang tua/wali (mahramnya). Selama libur wajib berbusana syar'i, menjaga nama baik pesantren, menunaikan tugas, dan melapor saat kepulangan. Santri yang tetap di pesantren saat libur wajib melapor ke kepala kepengasuhan. Kegiatan naik gunung, berkemah, seminar, temu akbar, dan sejenisnya diperbolehkan seizin pesantren.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "pulang",
+        "perpulangan",
+        "kedatangan",
+        "barang bawaan",
+        "libur",
+        "liburan",
+        "jemput",
+        "mahram",
+        "putri dijemput",
+        "naik gunung",
+        "berkemah",
+        "seminar",
+        "temu akbar",
+        "kembali"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 11, 13–14 & 20 (PDF hal. 18, 20–21 & 27)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-04",
+      "pasal": "Tata Tertib Kepengasuhan • Bab IV–VI & Kategori Pelanggaran • Bab III Bagian D No. 2-3",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Penjengukan (2 Pekan Sekali), Paket Barang, dan Larangan Belanja Online",
+      "isi": "Barang/makanan dikirim saat jadwal penjengukan 2 pekan sekali. Barang mendesak (kebutuhan sekolah/obat) boleh dipaketkan seizin wali kamar, dititipkan di pos satpam (tidak diterima langsung), lalu dilaporkan dan dibuka di depan wali kamar. Berbagi makanan di luar jadwal penjengukan diperbolehkan sejumlah santri kamar. Dilarang kirim paket saat liburan. Dilarang transaksi jual beli online kecuali izin tertulis wali kelas/wali kamar. Saat penjengukan, wajib mematuhi SOP & waktu, memakai kartu izin keluar, boleh ikut penjengukan teman atas izin wali kamar serta kedua wali santri, dan santri yang tidak dijenguk boleh keluar asrama dengan pendampingan wali kamar.",
+      "sanksi": "Pesan online tanpa izin (Ringan): barang disita & dikembalikan ke orang tua. Jika metode COD (Ringan): wajib membayar biaya COD dan barang disita serta dikembalikan ke orang tua.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "penjengukan",
+        "jenguk",
+        "tidak dijenguk",
+        "pendampingan wali kamar",
+        "paket",
+        "satpam",
+        "makanan",
+        "obat",
+        "belanja online",
+        "shopee",
+        "tokopedia",
+        "cod",
+        "kartu izin"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 19–20 & 29–30 (PDF hal. 26–27 & 36–37)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-05",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian F No. 1",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Pelanggaran: Meninggalkan Pesantren Tanpa Izin (Kabur)",
+      "isi": "Santri meninggalkan lingkungan pesantren tanpa izin resmi (penjelasan tingkatan tertuang dalam SOP).",
+      "sanksi": "Ringan: diberikan nasihat. Sedang: tidak diperkenankan keluar dari pesantren selama 2 minggu. Berat: diberikan SP dan konsekuensi logis hasil musyawarah wali kelas, wali kamar, kesiswaan, BK, dan kepala divisi.",
+      "poin": null,
+      "tingkat": "Ringan - Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "kabur",
+        "keluar tanpa izin",
+        "minggat",
+        "meninggalkan pesantren",
+        "bolos asrama"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 35 (PDF hal. 42)"
+      }
+    },
+    {
+      "id": "DAFI-IZN-06",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian F No. 2-5",
+      "kategori": "Perizinan, Penjengukan & Perpulangan",
+      "judul": "Pelanggaran: Terlambat Kembali ke Pesantren & Menyalahgunakan Perizinan",
+      "isi": "Terlambat kembali ke pesantren tanpa izin (per jam, ≤3 hari, atau >3 hari tanpa udzur syar'i) atau menyalahgunakan perizinan.",
+      "sanksi": "Per jam (Ringan): tilawah 1 juz per jam keterlambatan. ≤3 hari (Sedang): bersih-bersih & buang sampah teras kamar sejumlah hari telat + tidak dijenguk 1 kali. >3 hari (Berat): restitusi, datang 30 menit lebih awal ke masjid setiap waktu shalat (bersihkan masjid, adzan/taujih, iqomah, shaf 1) sejumlah hari telat + tidak dijenguk 2 kali. Salah guna izin (Sedang): piket penjengukan 2 kali + tidak dijenguk 1 kali.",
+      "poin": null,
+      "tingkat": "Ringan - Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "terlambat kembali",
+        "telat balik",
+        "telat datang asrama",
+        "salah guna izin",
+        "kartu izin",
+        "tidak dijenguk"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 35–36 (PDF hal. 42–43)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-01",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 1-3, Kepengasuhan Bab II & Kategori Pelanggaran • Bab III Bagian D No. 1, 7, 13-14",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Kebersihan, Keindahan, Piket, dan Keamanan Kamar Asrama",
+      "isi": "Santri wajib menjaga kebersihan & keindahan diri, masjid, kelas, kamar, kamar mandi, dan lingkungan; membuang sampah pada tempatnya; menjalankan piket; serta dilarang mencoret sarana prasarana atau merusak tanaman. Seluruh kamar wajib terkunci saat halaqoh tahfidz dan ta'lim asrama; lemari wajib dikunci dan seluruh aliran listrik dimatikan saat meninggalkan kamar. Sidak barang dilakukan berkala.",
+      "sanksi": "Mengotori sarana (Ringan): membersihkan yang dikotori. Tidak piket (Ringan): menjalankan piket sesuai pos. Merusak sarana/fasilitas umum (Sedang): meminta maaf dan mengganti baru seharga barang yang dirusak.",
+      "poin": null,
+      "tingkat": "Ringan - Sedang",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "kebersihan",
+        "sampah",
+        "piket",
+        "coret",
+        "vandalisme",
+        "kunci kamar",
+        "kunci lemari",
+        "listrik",
+        "sidak",
+        "merusak"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 8, 19 & 29–31 (PDF hal. 15, 26 & 36–38)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-02",
+      "pasal": "Tata Tertib Umum • Bab VII Pasal 6, Kepengasuhan Bab III & Kategori Pelanggaran • Bab III Bagian D No. 6",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Kesehatan Santri, UKS, Jemur Kasur, dan Cuci Sprei",
+      "isi": "Santri wajib menjaga kesehatan dan Perilaku Hidup Bersih dan Sehat (PHBS). Santri sakit wajib melapor ke wali kamar untuk mendapat surat izin istirahat dan beristirahat di UKS selama kegiatan berlangsung. Santri wajib menjemur kasur minimal sebulan sekali dan mencuci sprei serta sarung bantal minimal sepekan sekali.",
+      "sanksi": "Tidak mencuci dan menjemur perlengkapan tidur minimal sebulan sekali (Ringan): mencuci dan menjemur perlengkapan tidurnya.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "sakit",
+        "sakit di asrama",
+        "asrama",
+        "uks",
+        "kesehatan",
+        "izin istirahat",
+        "kasur",
+        "jemur kasur",
+        "sprei",
+        "sarung bantal",
+        "phbs"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 10, 19 & 30 (PDF hal. 17, 26 & 37)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-03",
+      "pasal": "Tata Tertib Umum • Bab X Pasal 1-2 & Kategori Pelanggaran • Bab III Bagian G No. 1-4",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Hak Milik, Barang Bawaan Asrama, dan Pinjam Meminjam Barang",
+      "isi": "Santri wajib menjaga arsip penting dan perlengkapan pribadi (dilarang memiliki kasur/bantal/guling lebih dari satu, dan dilarang membawa lemari ke asrama tanpa izin). Santri wajib bertanggung jawab atas barang pinjaman, mengembalikan tepat waktu, serta mengganti jika rusak/hilang. Dilarang memakai hak milik orang lain tanpa izin.",
+      "sanksi": "Memakai hak milik orang lain tidak diamankan (Ringan): kembalikan & minta maaf. Mengambil barang tidak diamankan / merusak barang pinjaman (Ringan-Sedang): kembalikan/ganti sesuai harga barang. Mengambil barang diamankan <Rp50.000 (Sedang), >Rp50.000 atau >1 gram emas (Berat): restitusi, kembalikan barang/uang & minta maaf ke korban.",
+      "poin": null,
+      "tingkat": "Ringan - Berat",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "hak milik",
+        "mencuri",
+        "curi",
+        "ambil barang",
+        "pinjam",
+        "kasur",
+        "bantal",
+        "lemari",
+        "emas",
+        "ganti rugi"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 12 & 36–37 (PDF hal. 19 & 43–44)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-04",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 8, 9, 11, 12",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Pelanggaran Ringan: Hewan Peliharaan, Korek/Petasan, Main Bola di Kamar, Jualan Tanpa Izin",
+      "isi": "Santri dilarang membawa hewan peliharaan, membawa korek api dan petasan, bermain bola di kamar/tempat berpotensi merusak sarana, serta menjual/memperdagangkan barang tanpa izin kepala kepengasuhan.",
+      "sanksi": "Hewan peliharaan dikembalikan ke orang tua; korek api, petasan, dan bola disita oleh ustaz/ustazah; aktivitas penjualan/perdagangan tanpa izin dihentikan.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "hewan",
+        "kucing",
+        "korek api",
+        "petasan",
+        "mercon",
+        "main bola",
+        "jualan",
+        "berdagang"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 30–31 (PDF hal. 37–38)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-05",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 24",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Pelanggaran Berat: Membawa, Memiliki, atau Menghisap Rokok/Vape",
+      "isi": "Santri dilarang membeli, membawa, memiliki, menyimpan, dan/atau menghisap rokok dan benda sejenisnya (termasuk rokok elektrik/vape).",
+      "sanksi": "Lari keliling lapangan selama 15 menit dilakukan selama 12 kali dalam 1 bulan serta membuat mind mapping tentang bahaya rokok dan ditempel di mading sekolah (Kategori Berat pada revisi TA 2025/2026).",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "rokok",
+        "merokok",
+        "vape",
+        "pod",
+        "tembakau",
+        "hisap rokok",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 33 (PDF hal. 40)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-06",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 23, 25, 26",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Pelanggaran Berat: Berkelahi, Tawuran, dan Penyidangan",
+      "isi": "Santri dilarang berkelahi fisik, melakukan penganiayaan ringan/berat, tawuran, serta melakukan penyidangan gelap maupun terbuka disertai ancaman/kekerasan.",
+      "sanksi": "Berkelahi/tawuran (Berat): restitusi, membuang sampah seluruh gedung selama 2 minggu, serta membuat mind mapping cara mengendalikan emosi di mading sekolah. Penyidangan (Berat): restitusi & menjaga kebersihan/ketertiban perpustakaan 1 bulan. Penganiayaan berat: Berat dengan restitusi dan pemberian SPT.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "berkelahi",
+        "tawuran",
+        "pukul",
+        "aniaya",
+        "penganiayaan",
+        "sidang",
+        "penyidangan",
+        "kekerasan",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 33 (PDF hal. 40)"
+      }
+    },
+    {
+      "id": "DAFI-LNG-07",
+      "pasal": "Kategori Pelanggaran • Bab III Bagian D No. 27-29",
+      "kategori": "Lingkungan, Kesehatan & Hak Milik",
+      "judul": "Pelanggaran Berat: Senjata Tajam, NAPZA/Miras, dan Judi",
+      "isi": "Santri dilarang membawa/memiliki senjata tumpul, senjata angin, senjata tajam/api, membawa/mengonsumsi NAPZA atau miras, serta bermain judi dalam bentuk apapun.",
+      "sanksi": "Senjata tajam/tumpul/angin & NAPZA/miras (Berat): berat dengan restitusi dan pemberian SPT. Bermain judi (Ringan–Berat): Ringan (nasihat & kembalikan taruhan); Sedang (tidak boleh keluar pesantren 2 minggu); Berat (diberikan SP).",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "senjata",
+        "sajam",
+        "pisau",
+        "napza",
+        "narkoba",
+        "miras",
+        "alkohol",
+        "judi",
+        "taruhan",
+        "spt",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 33–34 (PDF hal. 40–41)"
+      }
+    },
+    {
+      "id": "DAFI-KEU-01",
+      "pasal": "Tata Tertib Umum • Bab VIII & Pelanggaran E (1)",
+      "kategori": "Keuangan, Organisasi & Bahasa",
+      "judul": "Smart Card, Batas Uang Tunai Maksimal Rp 50.000, dan Larangan ATM",
+      "isi": "1. Santri menggunakan smart card dalam bertransaksi jual beli di koperasi dan infak non-tunai. 2. Diizinkan membawa/menyimpan uang tunai maksimal Rp 50.000. 3. Dilarang membawa kartu ATM, pinjam-meminjam uang, dan mengambil uang orang lain.",
+      "sanksi": "Memiliki uang lebih dari ketentuan (Sedang): menabungkan uangnya di koperasi DAFI UTAMA SYARIAH dan membuat poster inspiratif sesuai tema yang ditentukan.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "uang",
+        "uang tunai",
+        "uang saku",
+        "uang jajan",
+        "50000",
+        "50.000",
+        "smart card",
+        "koperasi",
+        "atm",
+        "kartu atm",
+        "pinjam uang",
+        "utang"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 11 & 34 (PDF hal. 18 & 41)"
+      }
+    },
+    {
+      "id": "DAFI-KEU-02",
+      "pasal": "Tata Tertib Umum • Bab II Pasal 4-5 & Pelanggaran E (2)",
+      "kategori": "Keuangan, Organisasi & Bahasa",
+      "judul": "Ketentuan Infak, Wakaf, dan Larangan Penggelapan Dana Wakaf",
+      "isi": "Santri dianjurkan berinfak harian (tunai atau saldo smart card). Santri yang mendapat amanah menghimpun dana wakaf wajib segera menyerahkannya kepada petugas, wali kamar, atau wali kelas.",
+      "sanksi": "Menggelapkan dana wakaf pesantren (Berat): berat dengan restitusi, mengembalikan dana wakaf, menyampaikan permohonan maaf kepada Baziskaf DAFI, serta membuat karya tentang wakaf dan ditempel di mading sekolah.",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "pelanggaran",
+      "kata_kunci": [
+        "infak",
+        "infaq",
+        "wakaf",
+        "baziskaf",
+        "gelapkan",
+        "korupsi",
+        "dana wakaf"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 3–4 & 34 (PDF hal. 10–11 & 41)"
+      }
+    },
+    {
+      "id": "DAFI-KEU-03",
+      "pasal": "Tata Tertib Umum • Bab V Pasal 1",
+      "kategori": "Keuangan, Organisasi & Bahasa",
+      "judul": "Keorganisasian Santri (OSIDAFI, OSIS SMP, dan OSIM MA)",
+      "isi": "Santri wajib menjadi anggota dan aktif mengikuti kegiatan OSIDAFI (yang membawahi OSIS SMP dan OSIM MA), bersedia menjadi pengurus jika terpilih, menaati ketentuan pengurus, dan dilarang membuat organisasi lain di luar ketentuan. Pengurus OSIDAFI yang mendapatkan SP (Surat Peringatan) dikeluarkan dari kepengurusan.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "osidafi",
+        "osis",
+        "osim",
+        "organisasi",
+        "pengurus",
+        "sp pengurus"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 7 (PDF hal. 14)"
+      }
+    },
+    {
+      "id": "DAFI-KEU-04",
+      "pasal": "Tata Tertib Umum • Bab VI Pasal 1",
+      "kategori": "Keuangan, Organisasi & Bahasa",
+      "judul": "Kewajiban Bahasa Resmi (Indonesia, Arab, Inggris) dan Adab Berbahasa",
+      "isi": "Bahasa resmi pesantren adalah bahasa Indonesia, bahasa Arab, dan bahasa Inggris. Santri wajib berbahasa Arab atau Inggris di area yang ditentukan, mengikuti kegiatan bahasa, berbahasa sopan, serta dilarang mengejek santri lain yang aktif mempraktikkan bahasa internasional.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "kewajiban",
+      "kata_kunci": [
+        "bahasa",
+        "arab",
+        "inggris",
+        "indonesia",
+        "mufradat",
+        "mengejek bahasa",
+        "bahasa resmi"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 7–8 (PDF hal. 14–15)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-01",
+      "pasal": "Penghargaan & Konsekuensi • Bab I",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Penghargaan bagi Santri Berprestasi",
+      "isi": "Santri yang berprestasi berhak mendapatkan penghargaan berupa: (a) Piagam penghargaan, dan (b) Hadiah atau reward yang tidak mengikat.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "hak",
+      "kata_kunci": [
+        "penghargaan",
+        "prestasi",
+        "piagam",
+        "reward",
+        "hadiah",
+        "juara"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 23 (PDF hal. 30)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-02",
+      "pasal": "Penghargaan & Konsekuensi • Bab II Bagian A",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Tahapan Konsekuensi Pelanggaran Tingkatan Ringan",
+      "isi": "Setiap pelanggaran ringan dibimbing dengan restitusi dan tahapan: (a) Teguran dan nasihat santun; (b) Beristighfar 100 kali secara sirr; (c) Melakukan amal sholih sesuai konsekuensi logis. Jika melakukan pelanggaran ringan yang sama 3 kali dalam satu pekan, pelanggaran ke-4 otomatis naik menjadi konsekuensi tingkatan sedang.",
+      "sanksi": "Istighfar 100x sirr + amal sholih konsekuensi logis. Eskalasi: 3x dalam 1 pekan -> ke-4 naik ke Tingkatan Sedang.",
+      "poin": null,
+      "tingkat": "Ringan",
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "ringan",
+        "konsekuensi ringan",
+        "restitusi",
+        "istighfar",
+        "100 kali",
+        "amal sholih",
+        "eskalasi"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 23 (PDF hal. 30)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-03",
+      "pasal": "Penghargaan & Konsekuensi • Bab II Bagian B",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Tahapan Konsekuensi Pelanggaran Tingkatan Sedang",
+      "isi": "Tahapan konsekuensi sedang: (a) Teguran dan nasihat santun; (b) Beristighfar 200 kali secara sirr; (c) Melakukan amal sholih sesuai konsekuensi logis; (d) Mengisi dan menandatangani form pernyataan ke guru BK; (e) Santri menyampaikan kronologi via Zoom/video call kepada orang tua didampingi wali kelas/wali kamar. Jika melanggar tingkatan sedang 3 kali dalam satu bulan, pelanggaran ke-4 naik menjadi tingkatan berat.",
+      "sanksi": "Istighfar 200x sirr + form pernyataan BK + video call orang tua. Eskalasi: 3x dalam 1 bulan -> ke-4 naik ke Tingkatan Berat.",
+      "poin": null,
+      "tingkat": "Sedang",
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "sedang",
+        "konsekuensi sedang",
+        "istighfar",
+        "200 kali",
+        "form pernyataan",
+        "bk",
+        "video call",
+        "zoom",
+        "orang tua"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 23–24 (PDF hal. 30–31)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-04",
+      "pasal": "Penghargaan & Konsekuensi • Bab II Bagian C (1)",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Tahapan Pelanggaran Berat dengan Restitusi (SP1, SP2, SPT, dan Skorsing)",
+      "isi": "Tahapan pelanggaran berat dengan restitusi: teguran santun, istighfar 300 kali secara sirr, menandatangani formulir ke guru BK, dan santri menceritakan pelanggaran langsung kepada orang tua (atau video call bagi luar provinsi) didampingi wali kelas, wali kamar, BK, kepala sekolah/kepengasuhan. Akumulasi dalam 1 tahun ajaran: 1x -> SP1 & panggil orang tua; 2x -> SP2, panggil orang tua & skorsing belajar mandiri di rumah 3 hari; 3x -> SP3 (SPT), panggil orang tua & skorsing 7 hari; ke-4 -> dikembalikan kepada orang tua. Penetapan SP memperhatikan data tahun sebelumnya.",
+      "sanksi": "Istighfar 300x sirr + SP1 (1x), SP2 + skorsing 3 hari (2x), SP3/SPT + skorsing 7 hari (3x), dikembalikan ke orang tua (ke-4).",
+      "poin": null,
+      "tingkat": "Berat",
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "berat",
+        "pelanggaran berat",
+        "sp",
+        "sp1",
+        "sp2",
+        "sp3",
+        "spt",
+        "surat peringatan",
+        "skorsing",
+        "300 kali",
+        "dikembalikan",
+        "do",
+        "bk"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 24–25 (PDF hal. 31–32)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-05",
+      "pasal": "Penghargaan & Konsekuensi • Bab II Bagian C (2)",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Konsekuensi Pelanggaran Tingkatan Berat Tanpa Restitusi",
+      "isi": "Pemberian konsekuensi tingkatan berat tanpa restitusi diberlakukan atas pelanggaran tata tertib yang membahayakan fisik orang lain (serta pelecehan/penyimpangan seksual).",
+      "sanksi": "Santri langsung mendapatkan Surat Peringatan Terakhir (SPT), pemanggilan orang tua, dan dikembalikan kepada orang tua.",
+      "poin": null,
+      "tingkat": "Berat Tanpa Restitusi",
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "tanpa restitusi",
+        "spt",
+        "surat peringatan terakhir",
+        "dikembalikan ke orang tua",
+        "membahayakan fisik",
+        "pelanggaran berat"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 25 (PDF hal. 32)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-06",
+      "pasal": "Aturan Peralihan & Lampiran 1",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Ikrar Santri DAFI, Kondisi Khusus, dan Masa Berlaku Tata Tertib",
+      "isi": "Ikrar Santri Darul Fikri dibaca bersama setiap hari: siap memegang nilai Al-Qur'an dan As-Sunnah, menjadi penghafal Al-Qur'an berakhlak Qur'ani, menjaga nama baik pesantren, berusaha optimal, menaati tata tertib, dan sanggup menerima konsekuensi. Kejadian khusus yang belum tertuang diputuskan oleh kepala divisi terkait dengan diketahui direktur/pimpinan. Tatib berlaku sejak tanggal ditetapkan, dievaluasi minimal 1 tahun sekali, dan tata tertib sebelumnya dinyatakan tidak berlaku lagi.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "ikrar",
+        "janji santri",
+        "kondisi khusus",
+        "evaluasi",
+        "masa berlaku"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI Pesantren Al-Qur'an Science (TA 2025/2026)",
+        "halaman": "Hal. 38–39 (PDF hal. 45–46)"
+      }
+    },
+    {
+      "id": "DAFI-KNS-07",
+      "pasal": "Arsip Perbandingan Versi 2024 vs TA 2025/2026",
+      "kategori": "Konsekuensi, Restitusi & Penghargaan",
+      "judul": "Catatan Perubahan Tata Tertib: Versi 2024 ke TA 2025/2026",
+      "isi": "Perubahan utama dari edisi 2024 (disahkan 11 Juli 2024) ke edisi aktif TA 2025/2026 (disahkan 9 Agustus 2025): (1) Waktu ke masjid diubah dari 'sebelum iqamah untuk tilawah/murojaah' menjadi '5 menit sebelum adzan (dengan bell)'; (2) Larangan pakaian ditambah 'tidak bergambar makhluk hidup'; (3) Mainan terlarang dirinci (catur, kartu remi, uno, monopoli, ular tangga, domino) dan ditambah larangan main bola di kamar/tempat rawan rusak; (4) Salah ketik izin HP diperbaiki menjadi 'tidak diperbolehkan membawa handphone kecuali izin khusus'; (5) Pelanggaran Ibadah No. 2 ('tidak berdzikir & berdoa setelah shalat', Ringan pada 2024) diganti 'tidak shalat berjamaah tanpa izin syar'i' (Sedang), dan sanksi tidak tarawih/Al-Kahfi dipertegas; (6) Merokok naik dari kategori Sedang (2024) menjadi Berat (2025/2026); (7) Pencurian barang diamankan dirinci (<Rp50.000 Sedang, >Rp50.000 atau >1 gram emas Berat) dan sanksi bermain judi dirinci (Ringan–Berat); (8) Penetapan SP berat kini memperhatikan data pelanggaran berat tahun sebelumnya. Arsip PDF 2024 dapat diakses melalui tombol '2024' di header.",
+      "sanksi": null,
+      "poin": null,
+      "tingkat": null,
+      "tipe": "prosedur",
+      "kata_kunci": [
+        "2024",
+        "2025",
+        "2026",
+        "perubahan",
+        "revisi",
+        "versi lama",
+        "perbedaan",
+        "arsip",
+        "iqamah",
+        "tidak berdzikir"
+      ],
+      "sumber": {
+        "dokumen": "Tata Tertib Santri DAFI (Versi 2024 & TA 2025/2026)",
+        "halaman": "Arsip 2024 (11 Jul 2024) vs TA 2025/2026 (9 Agu 2025)"
+      }
+    }
+  ]
+}
